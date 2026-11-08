@@ -6,7 +6,7 @@ layout: false
 head:
   # 1º — negociação de idioma. Sem `defer` o script é bloqueante: ele executa
   #      durante o parse, antes mesmo de o <meta http-equiv="refresh"> abaixo
-  #      ser lido, garantindo que a escolha do navegador vença o fallback.
+  #      ser lido, garantindo que a escolha do navegador venha primeiro.
   - - script
     - src: ./lang-redirect.js
   # 2º — fallback para JavaScript desativado / script indisponível (1s dá
@@ -16,11 +16,13 @@ head:
       content: "1; url=./br/"
 ---
 
+<div class="vp-doc pf-lang-page">
+
 # Leonam Miiller
 
-Este site está disponível em três idiomas. Redirecionando automaticamente
-para o idioma do seu navegador…
+Redirecting automatically to your browser language.
+If you are not redirected, pick a language below.
 
-Se você não for redirecionado, escolha manualmente:
+<LanguageGrid />
 
-- [Português](/br/) · [English](/en/) · [Español](/es/)
+</div>

@@ -363,6 +363,96 @@
   }
 }
 
+/* -------------------------------------------------------- Language grid */
+
+/* Página raiz (`layout: false`): sem container padrão do tema, então o
+   wrapper `.vp-doc` do Markdown ganha aqui o tamanho e o respiro. */
+.vp-doc.pf-lang-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+.vp-doc .pf-lang-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.vp-doc .pf-lang {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+  color: inherit;
+  background-color: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: var(--pf-radius);
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.vp-doc .pf-lang:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+.vp-doc .pf-lang__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.vp-doc .pf-lang__name {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc .pf-lang__locale {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
+}
+
+.vp-doc .pf-lang__description {
+  margin: 0;
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc .pf-lang__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
+}
+
+.vp-doc .pf-lang__cta {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+}
+
+@media (min-width: 768px) {
+  .vp-doc .pf-lang-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* -------------------------------------------------------- Personal data */
 
 .vp-doc .pf-data {

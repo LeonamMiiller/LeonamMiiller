@@ -136,6 +136,8 @@ export interface UiTexts {
     stars: string
     viewAll: string
     viewProject: string
+    /** CTA do card de idioma na página raiz, ex.: "Acessar". */
+    openLanguage: string
   }
   categories: Record<SkillCategoryId, string>
   footer: {

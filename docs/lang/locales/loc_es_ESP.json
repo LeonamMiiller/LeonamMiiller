@@ -272,7 +272,8 @@
       "maritalStatus": "Estado civil",
       "stars": "estrellas",
       "viewAll": "Ver todo",
-      "viewProject": "Ver proyecto"
+      "viewProject": "Ver proyecto",
+      "openLanguage": "Entrar"
     },
     "categories": {
       "spoken": "Idiomas",

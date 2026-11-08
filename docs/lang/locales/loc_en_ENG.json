@@ -272,7 +272,8 @@
       "maritalStatus": "Marital status",
       "stars": "stars",
       "viewAll": "View all",
-      "viewProject": "View project"
+      "viewProject": "View project",
+      "openLanguage": "Enter"
     },
     "categories": {
       "spoken": "Languages",

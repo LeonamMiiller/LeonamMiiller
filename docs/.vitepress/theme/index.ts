@@ -10,6 +10,7 @@ import ProjectGrid from './components/ProjectGrid.vue'
 import PersonalData from './components/PersonalData.vue'
 import ReferenceList from './components/ReferenceList.vue'
 import ContactCards from './components/ContactCards.vue'
+import LanguageGrid from './components/LanguageGrid.vue'
 
 import './styles/tokens.css'
 import './styles/components.css'
@@ -27,5 +28,6 @@ export default {
     app.component('PersonalData', PersonalData)
     app.component('ReferenceList', ReferenceList)
     app.component('ContactCards', ContactCards)
+    app.component('LanguageGrid', LanguageGrid)
   }
 } satisfies Theme
