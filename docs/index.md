@@ -1,23 +1,18 @@
 ---
-title: Leonam Miiller — Desenvolvedor de Software
-description: "Portfólio de Leonam Miiller: experiência, habilidades e projetos com Delphi, Flutter, APIs REST e cloud."
+title: Leonam Miiller
+description: "Portfólio de Leonam Miiller — versão em Português (Brasil)."
+# Renderiza apenas o conteúdo (sem navbar/sidebar): esta página só redireciona.
+layout: false
+head:
+  - - meta
+    - http-equiv: refresh
+      content: "0; url=./br/"
 ---
 
-<Hero />
+# Português (Brasil)
 
-## Sobre mim
+Este site está disponível em três idiomas. Redirecionando para a versão em
+**Português (Brasil)**…
 
-<ProfileSummary />
-
-## Habilidades em destaque
-
-<SkillGrid :limit="9" />
-
-## Projetos em destaque
-
-<ProjectGrid :limit="4" />
-
-## Vamos trabalhar juntos?
-
-Estou aberto a novas oportunidades e projetos desafiadores.
-Entre em contato: [fale comigo](/contact).
+Se você não for redirecionado automaticamente, acesse a
+[página inicial em Português](/br/).

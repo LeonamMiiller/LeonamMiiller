@@ -20,6 +20,17 @@ export function createSiteConfig(): UserConfig {
     description: defaultContent.description,
     lastUpdated: true,
     cleanUrls: true,
+    /**
+     * URLs limpas por idioma (a fonte fica em `lang/<idioma>/`).
+     *
+     * `lang/br/curriculum.md` → `br/curriculum.md` → `/br/curriculum`
+     * `lang/en/projects.md`   → `en/projects.md`   → `/en/projects`
+     * `lang/es/contact.md`    → `es/contact.md`    → `/es/contact`
+     *
+     * As páginas continuam fisicamente em `docs/lang/` (mesma proporção
+     * entre `br`, `en` e `es`), enquanto o site publica rotas curtas.
+     */
+    rewrites: (page) => page.replace(/^lang\/(br|en|es)\//, '$1/'),
     locales: createLocales(),
     head: [
       [

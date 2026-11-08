@@ -172,7 +172,7 @@ export interface PortfolioContent {
 
 /**
  * Textos localizados — formato exato dos arquivos
- * `localization/loc_*.json` (tudo que é traduzível vive lá).
+ * `lang/locales/loc_*.json` (tudo que é traduzível vive lá).
  *
  * A única diferença para `PortfolioContent` são as skills: no JSON elas
  * são um mapa `id → nome` (traduzido por idioma), enquanto no conteúdo

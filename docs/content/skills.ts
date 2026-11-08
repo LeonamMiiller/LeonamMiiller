@@ -4,7 +4,7 @@ import type { SkillCategoryId } from './types'
  * Implementação única de skills (compartilhada por todos os idiomas).
  *
  * Os nomes exibidos NÃO estão aqui: cada `id` é uma chave de tradução
- * resolvida em `localization/loc_*.json` (campo `skills`).
+ * resolvida em `lang/locales/loc_*.json` (campo `skills`).
  * Ícone e categoria são dados neutros em idioma.
  */
 export interface SkillDefinition {
