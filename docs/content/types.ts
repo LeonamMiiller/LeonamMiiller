@@ -22,6 +22,7 @@ export type SkillCategoryId =
   | 'tool'
 
 export interface Skill {
+  id: string
   name: string
   /** URL do ícone (ícones usados no README). */
   icon: string
@@ -173,8 +174,7 @@ export interface PortfolioContent {
 }
 
 /**
- * Textos localizados — formato exato dos arquivos
- * `lang/locales/loc_*.json` (tudo que é traduzível vive lá).
+ * Formato completo de `lang/locales/loc_default.json`.
  *
  * A única diferença para `PortfolioContent` são as skills: no JSON elas
  * são um mapa `id → nome` (traduzido por idioma), enquanto no conteúdo
@@ -194,6 +194,15 @@ export interface Localization {
   contact: ContactInfo
   ui: UiTexts
 }
+
+/** Os demais arquivos de idioma podem omitir propriedades em qualquer nível. */
+export type LocalizationOverrides = DeepPartial<Localization>
+
+type DeepPartial<T> = T extends readonly (infer Item)[]
+  ? DeepPartial<Item>[]
+  : T extends object
+    ? { [Key in keyof T]?: DeepPartial<T[Key]> }
+    : T
 
 /** Entrada de idioma usada pelo restante do site. */
 export interface LocaleEntry {

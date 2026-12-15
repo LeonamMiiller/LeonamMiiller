@@ -1,0 +1,248 @@
+{
+  "title": "Leonam Miiller",
+  "description": "",
+  "profile": {
+    "fullName": "Leonam Won-Miiller dos Santos",
+    "displayName": "Leonam Miiller",
+    "role": "",
+    "tagline": "",
+    "avatar": "https://github.com/LeonamMiiller.png?size=256",
+    "summary": []
+  },
+  "personal": {
+    "nationality": "",
+    "birthDate": "20/04/1992",
+    "maritalStatus": ""
+  },
+  "skills": {
+    "english": "English",
+    "delphi": "Delphi",
+    "postgresql": "PostgreSQL",
+    "flutter": "Flutter",
+    "dart": "Dart",
+    "rest-api": "REST API",
+    "mysql": "MySQL",
+    "java": "Java",
+    "angular": "Angular",
+    "linux": "Linux",
+    "windows": "Windows",
+    "docker": "Docker",
+    "csharp": "C# .NET Core",
+    "mongodb": "MongoDB",
+    "visual-foxpro": "Visual FoxPro",
+    "azure": "MS Azure",
+    "aws": "AWS",
+    "jira": "Atlassian Jira",
+    "graphql": "GraphQL"
+  },
+  "experience": [
+    {
+      "company": "NSTECH",
+      "period": "08/2024 – 02/2026"
+    },
+    {
+      "company": "Maker Soluções Tecnológicas",
+      "period": "09/2023 – 08/2024",
+      "highlights": []
+    },
+    {
+      "company": "Linx",
+      "period": "10/2020 – 04/2022",
+      "highlights": []
+    },
+    {
+      "company": "A3Q Laboratórios",
+      "period": "05/2017 – 09/2020",
+      "highlights": []
+    },
+    {
+      "company": "Ecocentauros",
+      "period": "08/2015 – 06/2016",
+      "highlights": []
+    },
+    {
+      "role": "",
+      "company": "",
+      "location": "",
+      "period": "03/2013 – 04/2015",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "title": "",
+      "status": "",
+      "institution": "",
+      "location": "",
+      "description": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "LiquidGear",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/LiquidGear",
+      "language": "Visual Basic",
+      "stars": 13,
+      "topics": []
+    },
+    {
+      "name": "Onimusha-Dawn-of-Dreams-Patch-to-DVD9",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/Onimusha-Dawn-of-Dreams-Patch-to-DVD9",
+      "language": "Batchfile",
+      "stars": 12,
+      "topics": [
+        "PS2",
+        "Patch"
+      ]
+    },
+    {
+      "name": "MilkGear",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/MilkGear",
+      "language": "Visual Basic",
+      "stars": 7,
+      "topics": []
+    },
+    {
+      "name": "rE2MD",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/rE2MD",
+      "language": "C#",
+      "stars": 4,
+      "topics": []
+    },
+    {
+      "name": "PS2Tools",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/PS2Tools",
+      "language": "Batchfile",
+      "stars": 4,
+      "topics": []
+    },
+    {
+      "name": "Midnight-Club-3-Dub-Remix-DVD9-to-DVD5-patch",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/Midnight-Club-3-Dub-Remix-DVD9-to-DVD5-patch",
+      "language": "Batchfile",
+      "stars": 3,
+      "topics": [
+        "PS2",
+        "Patch"
+      ]
+    },
+    {
+      "name": "uXXX",
+      "description": "",
+      "url": "https://github.com/LeonamMiiller/uXXX",
+      "language": "Visual Basic",
+      "stars": 3,
+      "topics": []
+    }
+  ],
+  "references": [
+    {
+      "name": "Luiz R. A. F. Curado",
+      "role": "",
+      "github": "https://github.com/cfarl",
+      "linkedin": "https://www.linkedin.com/in/luiz-reginaldo-curado"
+    },
+    {
+      "name": "Adriano Moreira",
+      "role": "",
+      "github": "https://github.com/adriano-moreira",
+      "linkedin": "https://www.linkedin.com/in/moreira-adriano"
+    }
+  ],
+  "contact": {
+    "phone": "+55 45 99844-6320",
+    "email": "leonam.miiller@gmail.com",
+    "location": "Cascavel - PR",
+    "socials": [
+      {
+        "network": "github",
+        "label": "GitHub",
+        "url": "https://github.com/LeonamMiiller"
+      },
+      {
+        "network": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/leonam-miiller"
+      }
+    ]
+  },
+  "ui": {
+    "localeLabel": "",
+    "nav": [
+      {
+        "text": "",
+        "link": "/"
+      },
+      {
+        "text": "",
+        "link": "/curriculum"
+      },
+      {
+        "text": "",
+        "link": "/projects"
+      },
+      {
+        "text": "",
+        "link": "/contact"
+      }
+    ],
+    "sidebar": {
+      "main": "",
+      "connect": ""
+    },
+    "hero": {
+      "ctaResume": "",
+      "ctaProjects": "",
+      "ctaContact": ""
+    },
+    "labels": {
+      "skills": "",
+      "experience": "",
+      "education": "",
+      "projects": "",
+      "references": "",
+      "personalData": "",
+      "objective": "",
+      "period": "",
+      "company": "",
+      "location": "",
+      "email": "",
+      "phone": "",
+      "nationality": "",
+      "birthDate": "",
+      "maritalStatus": "",
+      "stars": "",
+      "viewAll": "",
+      "viewProject": "",
+      "openLanguage": ""
+    },
+    "categories": {
+      "spoken": "",
+      "language": "",
+      "framework": "Frameworks",
+      "web": "",
+      "database": "",
+      "cloud": "",
+      "tool": ""
+    },
+    "footer": {
+      "message": "",
+      "copyright": "© 2026 Leonam Miiller"
+    },
+    "theme": {
+      "outlineTitle": "",
+      "lastUpdated": "",
+      "docFooterPrev": "",
+      "docFooterNext": "",
+      "returnToTop": "",
+      "sidebarMenuLabel": "",
+      "darkModeLabel": ""
+    }
+  }
+}

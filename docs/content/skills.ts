@@ -33,7 +33,8 @@ export const skills: readonly SkillDefinition[] = [
   { id: 'visual-foxpro', icon: 'https://img.icons8.com/color/64/fox.png', category: 'language' },
   { id: 'azure', icon: 'https://img.icons8.com/color/64/azure-1.png', category: 'cloud' },
   { id: 'aws', icon: 'https://img.icons8.com/color/64/amazon-web-services.png', category: 'cloud' },
-  { id: 'jira', icon: 'https://img.icons8.com/color/64/jira.png', category: 'tool' }
+  { id: 'jira', icon: 'https://img.icons8.com/color/64/jira.png', category: 'tool' },
+  { id: 'graphql', icon: 'https://img.icons8.com/color/64/graphql.png', category: 'web'}
 ]
 
 export default skills

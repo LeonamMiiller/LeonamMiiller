@@ -548,7 +548,14 @@
 
 @media (min-width: 768px) {
   .vp-doc .pf-contact-list {
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .vp-doc .pf-contact {
+    flex: 1 1 max-content;
+    min-width: 0;
+    max-width: 100%;
   }
 }
 

@@ -36,7 +36,7 @@ const groupedSkills = computed<
 <template>
   <div v-if="limit" class="pf-skill-section">
     <div class="pf-skill-grid">
-      <figure v-for="skill in visibleSkills" :key="skill.name" class="pf-skill">
+      <figure v-for="skill in visibleSkills" :key="skill.id" class="pf-skill">
         <img :src="skill.icon" :alt="skill.name" width="48" height="48" loading="lazy" />
         <figcaption>{{ skill.name }}</figcaption>
       </figure>
@@ -50,7 +50,7 @@ const groupedSkills = computed<
     <section v-for="group in groupedSkills" :key="group.id" class="pf-skill-group">
       <h3>{{ group.label }}</h3>
       <div class="pf-skill-grid">
-        <figure v-for="skill in group.items" :key="skill.name" class="pf-skill">
+        <figure v-for="skill in group.items" :key="skill.id" class="pf-skill">
           <img :src="skill.icon" :alt="skill.name" width="48" height="48" loading="lazy" />
           <figcaption>{{ skill.name }}</figcaption>
         </figure>

@@ -1,8 +1,9 @@
-import type { Localization, LocaleEntry, PortfolioContent } from './types'
+import type { Localization, LocalizationOverrides, LocaleEntry, PortfolioContent } from './types'
 import { skills } from './skills'
-import ptBRTexts from '../lang/locales/loc_pt-BRA.json'
-import enTexts from '../lang/locales/loc_en_ENG.json'
-import esTexts from '../lang/locales/loc_es_ESP.json'
+import defaultTexts from '../lang/locales/loc_default.json'
+import ptBRTexts from '../lang/locales/loc_pt-BR.json'
+import enTexts from '../lang/locales/loc_en-US.json'
+import esTexts from '../lang/locales/loc_es-ES.json'
 
 /**
  * Registro central de idiomas (ponto de composição da camada de conteúdo).
@@ -15,27 +16,53 @@ import esTexts from '../lang/locales/loc_es_ESP.json'
  * As páginas vivem em `lang/`, mas as URLs públicas são limpas
  * (`/br`, `/en`, `/es`) graças ao `rewrites` configurado em `site/index.ts`.
  *
- * Fonte dos textos: `lang/locales/loc_*.json`.
+ * Fonte dos textos: `lang/locales/loc_default.json` e suas traduções em `loc_*.json`.
  * Fonte das skills: `content/skills.ts` (arquivo único), com o nome
  * traduzido resolvido pelo mapa `skills` do JSON do idioma.
  *
  * Para adicionar um novo idioma (Open/Closed):
- *   1. crie `lang/locales/loc_<código>.json` com os textos;
+ *   1. crie `lang/locales/loc_<idioma>-<REGIÃO>.json` com os textos;
  *   2. crie `lang/<código>/` com as páginas;
  *   3. registre-o em `localeEntries` abaixo (e no `rewrites` de `site/index.ts`).
  * Nenhum componente ou página precisa ser alterado.
  */
 
-/**
- * Compõe o conteúdo final de um idioma: textos localizados + lista de
- * skills (do arquivo único) traduzida pelo mapa do JSON.
- */
-function createContent(lang: string, texts: Localization): PortfolioContent {
+function isObject(value: unknown): value is Record<string, unknown> {
+  return value !== null && typeof value === 'object' && !Array.isArray(value)
+}
+
+function mergeTexts(fallback: unknown, localized: unknown): unknown {
+  if (localized === undefined) return fallback
+
+  // Listas localizadas definem o tamanho. Os registros correspondem pela posição.
+  if (Array.isArray(fallback) && Array.isArray(localized)) {
+    return localized.map((item, index) => mergeTexts(fallback[index], item))
+  }
+
+  if (isObject(fallback) && isObject(localized)) {
+    const keys = new Set([...Object.keys(fallback), ...Object.keys(localized)])
+    return Object.fromEntries(
+      [...keys].map((key) => [
+        key,
+        mergeTexts(
+          Object.hasOwn(fallback, key) ? fallback[key] : undefined,
+          Object.hasOwn(localized, key) ? localized[key] : undefined
+        )
+      ])
+    )
+  }
+
+  return localized
+}
+
+function createContent(lang: string, overrides: LocalizationOverrides): PortfolioContent {
+  const texts = mergeTexts(defaultTexts as Localization, overrides) as Localization
   return {
     ...texts,
     lang,
     skills: skills.map(({ id, icon, category }) => ({
-      name: texts.skills[id],
+      id,
+      name: texts.skills[id] ?? '',
       icon,
       category
     }))
@@ -43,11 +70,9 @@ function createContent(lang: string, texts: Localization): PortfolioContent {
 }
 
 export const localeEntries: readonly LocaleEntry[] = [
-  // `as Localization` apenas afrouxa os literais de string que o JSON
-  // infere (ex.: socials.network) para os tipos literais do domínio.
-  { vitepressKey: 'root', routeBase: '/br', content: createContent('pt-BR', ptBRTexts as Localization) },
-  { vitepressKey: 'en', routeBase: '/en', content: createContent('en', enTexts as Localization) },
-  { vitepressKey: 'es', routeBase: '/es', content: createContent('es', esTexts as Localization) }
+  { vitepressKey: 'root', routeBase: '/br', content: createContent('pt-BR', ptBRTexts) },
+  { vitepressKey: 'en', routeBase: '/en', content: createContent('en', enTexts) },
+  { vitepressKey: 'es', routeBase: '/es', content: createContent('es', esTexts) }
 ]
 
 const entriesByLang = new Map<string, LocaleEntry>(
