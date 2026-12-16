@@ -41,7 +41,6 @@
     },
     {
       "role": "Software Development Analyst",
-      "company": "A3Q Laboratories",
       "location": "Cascavel - PR, Brazil",
       "highlights": [
         "Responsible for developing and maintaining the company core system, ensuring continuous operation.",
@@ -187,7 +186,8 @@
       "web": "Web & APIs",
       "database": "Databases",
       "cloud": "Cloud & DevOps",
-      "tool": "Systems & Tools"
+      "tool": "Systems & Tools",
+      "ai-agent": "AI Agent"
     },
     "footer": {
       "message": "Built with VitePress"

@@ -9,9 +9,9 @@ description: "Portafolio de Leonam Miiller: experiencia, habilidades y proyectos
 
 <ProfileSummary />
 
-## Habilidades destacadas
+## Habilidades destacadas {#featured-skills}
 
-<SkillGrid :limit="9" />
+<SkillGrid :limit="10" />
 
 ## Proyectos destacados
 

@@ -30,7 +30,7 @@ const telHref = computed(
   <div class="pf-socials">
     <a
       v-for="social in content.contact.socials"
-      :key="social.network"
+      :key="social.url"
       class="vp-button alt"
       :href="social.url"
       target="_blank"

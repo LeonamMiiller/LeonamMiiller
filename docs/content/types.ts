@@ -12,14 +12,7 @@
  */
 
 /** Categorias de habilidades. O rótulo exibido fica em `ui.categories`. */
-export type SkillCategoryId =
-  | 'spoken'
-  | 'language'
-  | 'framework'
-  | 'web'
-  | 'database'
-  | 'cloud'
-  | 'tool'
+export type SkillCategoryId = string[]
 
 export interface Skill {
   id: string
@@ -27,6 +20,8 @@ export interface Skill {
   /** URL do ícone (ícones usados no README). */
   icon: string
   category: SkillCategoryId
+  /** Prioridade nos destaques. Valores menores aparecem primeiro. */
+  highlight: number
 }
 
 export interface Experience {
@@ -68,7 +63,7 @@ export interface Reference {
 }
 
 export interface SocialLink {
-  network: 'github' | 'linkedin'
+  network: string[]
   label: string
   url: string
 }
@@ -140,7 +135,7 @@ export interface UiTexts {
     /** CTA do card de idioma na página raiz, ex.: "Acessar". */
     openLanguage: string
   }
-  categories: Record<SkillCategoryId, string>
+  categories: Record<string, string>
   footer: {
     message: string
     copyright: string

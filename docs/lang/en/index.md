@@ -9,9 +9,9 @@ description: "Leonam Miiller's portfolio: experience, skills and projects with D
 
 <ProfileSummary />
 
-## Featured skills
+## Featured skills {#featured-skills}
 
-<SkillGrid :limit="9" />
+<SkillGrid :limit="10" />
 
 ## Featured projects
 

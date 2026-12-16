@@ -16,6 +16,10 @@
   },
   "skills": {
     "english": "English",
+    "portuguese": "Portuguese",
+    "spanish": "Espanhol",
+    "rea": "Reverse Engineering",
+    "git": "Git",
     "delphi": "Delphi",
     "postgresql": "PostgreSQL",
     "flutter": "Flutter",
@@ -33,7 +37,12 @@
     "azure": "MS Azure",
     "aws": "AWS",
     "jira": "Atlassian Jira",
-    "graphql": "GraphQL"
+    "graphql": "GraphQL",
+    "nextjs" : "NextJS",
+    "nodejs" : "NodeJS",
+    "claude-ai": "Claude AI",
+    "codex-ai" : "ChatGPT",
+    "gemini-ai" : "Gemini AI"
   },
   "experience": [
     {
@@ -161,12 +170,12 @@
     "location": "Cascavel - PR",
     "socials": [
       {
-        "network": "github",
+        "network": ["github"],
         "label": "GitHub",
         "url": "https://github.com/LeonamMiiller"
       },
       {
-        "network": "linkedin",
+        "network": ["linkedin"],
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/leonam-miiller"
       }
@@ -223,13 +232,15 @@
       "openLanguage": ""
     },
     "categories": {
+      "primary": "Primary",
       "spoken": "",
       "language": "",
       "framework": "Frameworks",
-      "web": "",
+      "web": "Web & APIs",
       "database": "",
-      "cloud": "",
-      "tool": ""
+      "cloud": "Cloud & DevOps",
+      "tool": "",
+      "ai-agent": ""
     },
     "footer": {
       "message": "",

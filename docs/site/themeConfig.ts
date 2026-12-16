@@ -10,10 +10,9 @@ export function createThemeConfig(entry: LocaleEntry): DefaultTheme.Config {
   return {
     nav: createNav(entry),
     sidebar: createSidebar(entry),
-    socialLinks: content.contact.socials.map((social) => ({
-      icon: social.network,
-      link: social.url
-    })),
+    socialLinks: content.contact.socials.flatMap(({ network: [icon], url }) =>
+      icon ? [{ icon, link: url }] : []
+    ),
     outlineTitle: content.ui.theme.outlineTitle,
     lastUpdatedText: content.ui.theme.lastUpdated,
     docFooter: {

@@ -60,19 +60,20 @@ function createContent(lang: string, overrides: LocalizationOverrides): Portfoli
   return {
     ...texts,
     lang,
-    skills: skills.map(({ id, icon, category }) => ({
+    skills: skills.map(({ id, icon, category, highlight }) => ({
       id,
       name: texts.skills[id] ?? '',
       icon,
-      category
+      category,
+      highlight
     }))
   }
 }
 
 export const localeEntries: readonly LocaleEntry[] = [
   { vitepressKey: 'root', routeBase: '/br', content: createContent('pt-BR', ptBRTexts) },
-  { vitepressKey: 'en', routeBase: '/en', content: createContent('en', enTexts) },
-  { vitepressKey: 'es', routeBase: '/es', content: createContent('es', esTexts) }
+  { vitepressKey: 'en', routeBase: '/en', content: createContent('en-US', enTexts) },
+  { vitepressKey: 'es', routeBase: '/es', content: createContent('es-ES', esTexts) }
 ]
 
 const entriesByLang = new Map<string, LocaleEntry>(

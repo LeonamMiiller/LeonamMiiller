@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { usePortfolio } from '../composables/usePortfolio'
-import type { Skill, SkillCategoryId } from '../../../content/types'
+import type { Skill } from '../../../content/types'
 
 const props = defineProps<{
   /** Limita a quantidade de habilidades (usado na página inicial). */
@@ -10,24 +10,31 @@ const props = defineProps<{
 
 const { content, linkTo } = usePortfolio()
 
-const visibleSkills = computed<Skill[]>(() =>
-  props.limit ? content.value.skills.slice(0, props.limit) : content.value.skills
-)
+const visibleSkills = computed<Skill[]>(() => {
+  const { lang, skills } = content.value
+  const collator = new Intl.Collator(lang)
+
+  return [...skills]
+    .sort((a, b) => a.highlight - b.highlight || collator.compare(a.name, b.name))
+    .slice(0, props.limit)
+})
 
 const groupedSkills = computed<
-  Array<{ id: SkillCategoryId; label: string; items: Skill[] }>
+  Array<{ id: string; label: string; items: Skill[] }>
 >(() => {
-  const groups = new Map<SkillCategoryId, Skill[]>()
+  const groups = new Map<string, Skill[]>()
 
   for (const skill of content.value.skills) {
-    const bucket = groups.get(skill.category)
-    if (bucket) bucket.push(skill)
-    else groups.set(skill.category, [skill])
+    for (const category of new Set(skill.category)) {
+      const bucket = groups.get(category)
+      if (bucket) bucket.push(skill)
+      else groups.set(category, [skill])
+    }
   }
 
   return [...groups.entries()].map(([id, items]) => ({
     id,
-    label: content.value.ui.categories[id],
+    label: content.value.ui.categories[id] ?? id,
     items
   }))
 })

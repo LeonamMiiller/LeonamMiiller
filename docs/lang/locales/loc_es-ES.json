@@ -13,7 +13,10 @@
     "maritalStatus": "Casado"
   },
   "skills": {
-    "english": "Inglés"
+    "english": "Inglés",
+    "portuguese": "Portugués",
+    "spanish": "Español",
+    "rea": "Ingeniería inversa"
   },
   "experience": [
     {
@@ -183,12 +186,14 @@
       "openLanguage": "Entrar"
     },
     "categories": {
+      "primary": "Principales",
       "spoken": "Idiomas",
       "language": "Lenguajes de programación",
       "web": "Web y APIs",
       "database": "Bases de datos",
       "cloud": "Cloud y DevOps",
-      "tool": "Sistemas y herramientas"
+      "tool": "Sistemas y herramientas",
+      "ai-agent": "Agente de IA"
     },
     "footer": {
       "message": "Hecho con VitePress"
