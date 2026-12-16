@@ -1,21 +1,18 @@
 import type { DefaultTheme } from 'vitepress'
 import type { LocaleEntry } from '../content/types'
-import { localePath } from '../content/registry'
+import { createNav } from './nav'
 
 /**
  * Monta a sidebar de um idioma: navegação principal + atalhos sociais.
  * Um único array aplica-se a todas as páginas do idioma.
  */
-export function createSidebar(entry: LocaleEntry): DefaultTheme.Sidebar {
+export function createSidebar(entry: LocaleEntry): DefaultTheme.SidebarItem[] {
   const { content } = entry
 
   return [
     {
       text: content.ui.sidebar.main,
-      items: content.ui.nav.map((item) => ({
-        text: item.text,
-        link: localePath(entry.routeBase, item.link)
-      }))
+      items: createNav(entry)
     },
     {
       text: content.ui.sidebar.connect,

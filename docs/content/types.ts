@@ -169,13 +169,14 @@ export interface PortfolioContent {
 }
 
 /**
- * Formato completo de `lang/locales/loc_default.json`.
+ * Formato completo de `locales/loc_default.json`.
  *
  * A única diferença para `PortfolioContent` são as skills: no JSON elas
  * são um mapa `id → nome` (traduzido por idioma), enquanto no conteúdo
  * final elas são a lista resolvida vinda de `content/skills.ts`.
  */
 export interface Localization {
+  pages: typeof import('../locales/loc_default.json')['pages']
   title: string
   description: string
   profile: Profile
@@ -201,9 +202,9 @@ type DeepPartial<T> = T extends readonly (infer Item)[]
 
 /** Entrada de idioma usada pelo restante do site. */
 export interface LocaleEntry {
-  /** Chave de rota do VitePress: "root" para o idioma principal. */
+  /** Prefixo de idioma usado como chave de locale no VitePress. */
   vitepressKey: string
-  /** Prefixo de rota SEM barra final: "" | "/en" | "/es". */
+  /** Prefixo de rota sem barra final, como "/br". */
   routeBase: string
   content: PortfolioContent
 }

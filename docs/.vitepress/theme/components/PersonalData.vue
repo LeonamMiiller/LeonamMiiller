@@ -2,7 +2,9 @@
 import { computed } from 'vue'
 import { usePortfolio } from '../composables/usePortfolio'
 
-const { content } = usePortfolio()
+const props = defineProps<{ lang: string }>()
+
+const { content } = usePortfolio(() => props.lang)
 
 const telHref = computed(
   () => `tel:${content.value.contact.phone.replace(/[^\d+]/g, '')}`

@@ -1,5 +1,5 @@
 import { computed } from 'vue'
-import { useData, withBase } from 'vitepress'
+import { withBase } from 'vitepress'
 import { getLocaleEntry, localePath } from '../../../content/registry'
 import type { LocaleEntry, PortfolioContent } from '../../../content/types'
 
@@ -9,10 +9,8 @@ import type { LocaleEntry, PortfolioContent } from '../../../content/types'
  * Os componentes dependem da abstração `PortfolioContent`, nunca de um
  * arquivo concreto de idioma (Dependência de Inversão — DIP).
  */
-export function usePortfolio() {
-  const { lang } = useData()
-
-  const entry = computed<LocaleEntry>(() => getLocaleEntry(lang.value))
+export function usePortfolio(getLang: () => string) {
+  const entry = computed<LocaleEntry>(() => getLocaleEntry(getLang()))
   const content = computed<PortfolioContent>(() => entry.value.content)
 
   /** URL interna completa: prefixo do idioma + base do site. */

@@ -1,6 +1,9 @@
 import type { UserConfig } from 'vitepress'
 import { localeEntries } from '../content/registry'
 import { createLocales } from './locales'
+import { defaultLocalization, localizedRoutes } from './i18n'
+import type { LocaleParams } from './i18n'
+import { getPageTemplates } from './routes/[lang]-[page].paths'
 
 /**
  * Fábrica da configuração do VitePress (ponto de composição do site).
@@ -20,17 +23,46 @@ export function createSiteConfig(): UserConfig {
     description: defaultContent.description,
     lastUpdated: true,
     cleanUrls: true,
-    /**
-     * URLs limpas por idioma (a fonte fica em `lang/<idioma>/`).
-     *
-     * `lang/br/curriculum.md` → `br/curriculum.md` → `/br/curriculum`
-     * `lang/en/projects.md`   → `en/projects.md`   → `/en/projects`
-     * `lang/es/contact.md`    → `es/contact.md`    → `/es/contact`
-     *
-     * As páginas continuam fisicamente em `docs/lang/` (mesma proporção
-     * entre `br`, `en` e `es`), enquanto o site publica rotas curtas.
-     */
-    rewrites: (page) => page.replace(/^lang\/(br|en|es)\//, '$1/'),
+    srcExclude: getPageTemplates().map((template) => `site/pages/${template}`),
+    markdown: {
+      config(md) {
+        // O plugin de âncoras gera o rótulo antes de o Vue avaliar o título.
+        md.core.ruler.push('localized_heading_permalinks', ({ tokens }) => {
+          for (const token of tokens) {
+            for (const child of token.children ?? []) {
+              if (child.attrGet('class') !== 'header-anchor') continue
+              const label = child.attrGet('aria-label') ?? ''
+              const expression = label.match(/\{\{\s*((?:\$params\.localization\.pages|redirect)\.[\w.]+)\s*\}\}/)?.[1]
+              if (!expression) continue
+              child.attrs = child.attrs?.filter(([name]) => name !== 'aria-label') ?? []
+              child.attrSet(':aria-label', expression)
+            }
+          }
+        })
+      }
+    },
+    rewrites: (page) => {
+      const prefix = 'site/routes/'
+      const route = localizedRoutes.find(({ lang }) => page.startsWith(`${prefix}${lang}-`))
+      if (!route) return page
+
+      const filename = page.slice(prefix.length + route.lang.length + 1)
+      return `${route.lang}/${filename}`
+    },
+    transformPageData(pageData) {
+      if (pageData.relativePath === 'index.md') {
+        const { title, description } = defaultLocalization.pages.redirect
+        return { title, description }
+      }
+
+      const params = pageData.params as (LocaleParams & { page: string }) | undefined
+      if (!params) return
+
+      const key = params.page === 'index' ? 'home' : params.page
+      const pages = params.localization.pages
+      const texts = Object.hasOwn(pages, key) ? pages[key as keyof typeof pages] : undefined
+      if (texts) return { title: texts.title, description: texts.description }
+    },
     locales: createLocales(),
     head: [
       [

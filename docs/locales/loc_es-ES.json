@@ -207,5 +207,51 @@
       "sidebarMenuLabel": "Menú",
       "darkModeLabel": "Cambiar tema"
     }
+  },
+  "pages": {
+    "redirect": {
+      "title": "Leonam Miiller",
+      "description": "Portfólio de Leonam Miiller — redirecionamento por idioma.",
+      "heading": "Leonam Miiller",
+      "message": "Redirecting automatically to your browser language.",
+      "chooseLanguage": "If you are not redirected, pick a language below."
+    },
+    "home": {
+      "title": "Leonam Miiller — Desarrollador de Software",
+      "description": "Portafolio de Leonam Miiller: experiencia, habilidades y proyectos con Delphi, Flutter, APIs REST y cloud.",
+      "about": "Sobre mí",
+      "featuredSkills": "Habilidades destacadas",
+      "featuredProjects": "Proyectos destacados",
+      "workTogether": "Trabajemos juntos",
+      "workIntro": "Estoy abierto a nuevas oportunidades y proyectos desafiantes.",
+      "contactPrefix": "Contáctame:",
+      "contactLink": "hablemos",
+      "contactSuffix": "."
+    },
+    "contact": {
+      "title": "Contacto — Leonam Miiller",
+      "description": "Contacta con Leonam Miiller por correo, teléfono o redes profesionales.",
+      "heading": "Contacto",
+      "intro": "¡Hablemos! Elige el canal que prefieras:"
+    },
+    "curriculum": {
+      "title": "Currículum — Leonam Miiller",
+      "description": "Experiencia profesional, habilidades, formación y datos personales de Leonam Miiller.",
+      "heading": "Currículum",
+      "objective": "Objetivo",
+      "skills": "Habilidades",
+      "experience": "Experiencia",
+      "education": "Formación",
+      "personalData": "Datos personales",
+      "references": "Referencias"
+    },
+    "projects": {
+      "title": "Proyectos — Leonam Miiller",
+      "description": "Proyectos destacados en GitHub de Leonam Miiller — herramientas, patches y utilidades.",
+      "heading": "Proyectos",
+      "githubPrefix": "Más proyectos en mi",
+      "githubLink": "perfil de GitHub",
+      "githubSuffix": "."
+    }
   }
 }

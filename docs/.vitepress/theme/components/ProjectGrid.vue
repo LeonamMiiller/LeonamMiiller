@@ -3,11 +3,12 @@ import { computed } from 'vue'
 import { usePortfolio } from '../composables/usePortfolio'
 
 const props = defineProps<{
+  lang: string
   /** Limita a quantidade de projetos (usado na página inicial). */
   limit?: number
 }>()
 
-const { content } = usePortfolio()
+const { content } = usePortfolio(() => props.lang)
 
 const visibleProjects = computed(() =>
   props.limit ? content.value.projects.slice(0, props.limit) : content.value.projects

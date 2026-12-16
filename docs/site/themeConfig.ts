@@ -9,7 +9,7 @@ export function createThemeConfig(entry: LocaleEntry): DefaultTheme.Config {
 
   return {
     nav: createNav(entry),
-    sidebar: createSidebar(entry),
+    sidebar: { [`${entry.routeBase}/`]: createSidebar(entry) },
     socialLinks: content.contact.socials.flatMap(({ network: [icon], url }) =>
       icon ? [{ icon, link: url }] : []
     ),

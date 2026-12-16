@@ -4,11 +4,12 @@ import { usePortfolio } from '../composables/usePortfolio'
 import type { Skill } from '../../../content/types'
 
 const props = defineProps<{
+  lang: string
   /** Limita a quantidade de habilidades (usado na página inicial). */
   limit?: number
 }>()
 
-const { content, linkTo } = usePortfolio()
+const { content, linkTo } = usePortfolio(() => props.lang)
 
 const visibleSkills = computed<Skill[]>(() => {
   const { lang, skills } = content.value

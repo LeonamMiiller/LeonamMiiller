@@ -207,5 +207,51 @@
       "sidebarMenuLabel": "Menu",
       "darkModeLabel": "Alternar tema"
     }
+  },
+  "pages": {
+    "redirect": {
+      "title": "Leonam Miiller",
+      "description": "Portfólio de Leonam Miiller — redirecionamento por idioma.",
+      "heading": "Leonam Miiller",
+      "message": "Redirecting automatically to your browser language.",
+      "chooseLanguage": "If you are not redirected, pick a language below."
+    },
+    "home": {
+      "title": "Leonam Miiller — Desenvolvedor de Software",
+      "description": "Portfólio de Leonam Miiller: experiência, habilidades e projetos com Delphi, Flutter, APIs REST e cloud.",
+      "about": "Sobre mim",
+      "featuredSkills": "Habilidades em destaque",
+      "featuredProjects": "Projetos em destaque",
+      "workTogether": "Vamos trabalhar juntos?",
+      "workIntro": "Estou aberto a novas oportunidades e projetos desafiadores.",
+      "contactPrefix": "Entre em contato:",
+      "contactLink": "fale comigo",
+      "contactSuffix": "."
+    },
+    "contact": {
+      "title": "Contato — Leonam Miiller",
+      "description": "Entre em contato com Leonam Miiller por e-mail, telefone ou redes profissionais.",
+      "heading": "Contato",
+      "intro": "Vamos conversar? Escolha o canal que preferir:"
+    },
+    "curriculum": {
+      "title": "Currículo — Leonam Miiller",
+      "description": "Experiência profissional, habilidades, formação e dados pessoais de Leonam Miiller.",
+      "heading": "Currículo",
+      "objective": "Objetivo",
+      "skills": "Habilidades",
+      "experience": "Experiência",
+      "education": "Formação",
+      "personalData": "Dados pessoais",
+      "references": "Referências"
+    },
+    "projects": {
+      "title": "Projetos — Leonam Miiller",
+      "description": "Projetos em destaque no GitHub de Leonam Miiller — ferramentas, patches e utilitários.",
+      "heading": "Projetos",
+      "githubPrefix": "Mais projetos no meu",
+      "githubLink": "perfil do GitHub",
+      "githubSuffix": "."
+    }
   }
 }

@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { usePortfolio } from '../composables/usePortfolio'
 
-const { content } = usePortfolio()
+const props = defineProps<{ lang: string }>()
+
+const { content } = usePortfolio(() => props.lang)
 </script>
 
 <template>

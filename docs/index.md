@@ -1,6 +1,4 @@
 ---
-title: Leonam Miiller
-description: "Portfólio de Leonam Miiller — redirecionamento por idioma."
 # Renderiza apenas o conteúdo (sem navbar/sidebar): esta página só redireciona.
 layout: false
 head:
@@ -16,12 +14,19 @@ head:
       content: "1; url=./br/"
 ---
 
+<script setup lang="ts">
+import { defaultLocalization } from './site/i18n'
+
+const { redirect } = defaultLocalization.pages
+</script>
+
 <div class="vp-doc pf-lang-page">
 
-# Leonam Miiller
+# {{ redirect.heading }} {#language-selection}
 
-Redirecting automatically to your browser language.
-If you are not redirected, pick a language below.
+{{ redirect.message }}
+
+{{ redirect.chooseLanguage }}
 
 <LanguageGrid />
 

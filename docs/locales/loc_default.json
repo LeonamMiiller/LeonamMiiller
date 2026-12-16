@@ -255,5 +255,51 @@
       "sidebarMenuLabel": "",
       "darkModeLabel": ""
     }
+  },
+  "pages": {
+    "redirect": {
+      "title": "Leonam Miiller",
+      "description": "Portfólio de Leonam Miiller — redirecionamento por idioma.",
+      "heading": "Leonam Miiller",
+      "message": "Redirecting automatically to your browser language.",
+      "chooseLanguage": "If you are not redirected, pick a language below."
+    },
+    "home": {
+      "title": "Leonam Miiller — Software Developer",
+      "description": "Leonam Miiller's portfolio: experience, skills and projects with Delphi, Flutter, REST APIs and cloud.",
+      "about": "About me",
+      "featuredSkills": "Featured skills",
+      "featuredProjects": "Featured projects",
+      "workTogether": "Let's work together",
+      "workIntro": "I'm open to new opportunities and challenging projects.",
+      "contactPrefix": "Get in touch:",
+      "contactLink": "say hello",
+      "contactSuffix": "."
+    },
+    "contact": {
+      "title": "Contact — Leonam Miiller",
+      "description": "Get in touch with Leonam Miiller by email, phone or professional networks.",
+      "heading": "Contact",
+      "intro": "Let's talk! Pick the channel you prefer:"
+    },
+    "curriculum": {
+      "title": "Resume — Leonam Miiller",
+      "description": "Professional experience, skills, education and personal details of Leonam Miiller.",
+      "heading": "Resume",
+      "objective": "Objective",
+      "skills": "Skills",
+      "experience": "Experience",
+      "education": "Education",
+      "personalData": "Personal details",
+      "references": "References"
+    },
+    "projects": {
+      "title": "Projects — Leonam Miiller",
+      "description": "Featured GitHub projects by Leonam Miiller — tools, patches and utilities.",
+      "heading": "Projects",
+      "githubPrefix": "More projects on my",
+      "githubLink": "GitHub profile",
+      "githubSuffix": "."
+    }
   }
 }

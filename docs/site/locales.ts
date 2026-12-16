@@ -5,8 +5,7 @@ import { createThemeConfig } from './themeConfig'
 type SiteLocales = NonNullable<UserConfig['locales']>
 
 /**
- * Registra os idiomas no VitePress. O idioma principal usa a chave "root"
- * (servido na raiz do site); os demais recebem o prefixo da sua rota.
+ * Registra os idiomas no VitePress. Cada idioma usa seu prefixo de rota como chave.
  */
 export function createLocales(): SiteLocales {
   const locales: SiteLocales = {}
@@ -15,7 +14,7 @@ export function createLocales(): SiteLocales {
     locales[entry.vitepressKey] = {
       label: entry.content.ui.localeLabel,
       lang: entry.content.lang,
-      link: entry.routeBase === '' ? '/' : `${entry.routeBase}/`,
+      link: `${entry.routeBase}/`,
       title: entry.content.profile.displayName,
       description: entry.content.description,
       themeConfig: createThemeConfig(entry)
