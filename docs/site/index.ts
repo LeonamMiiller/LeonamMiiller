@@ -42,13 +42,29 @@ export function createSiteConfig(): UserConfig {
     },
     rewrites: (page) => {
       const prefix = 'site/routes/'
+      if (page.startsWith(`${prefix}auto-`)) return page.slice(prefix.length + 'auto-'.length)
       const route = localizedRoutes.find(({ lang }) => page.startsWith(`${prefix}${lang}-`))
       if (!route) return page
 
       const filename = page.slice(prefix.length + route.lang.length + 1)
       return `${route.lang}/${filename}`
     },
-    transformPageData(pageData) {
+    transformPageData(pageData, { siteConfig }) {
+      if (pageData.params?.lang === 'auto') {
+        const { title, description } = defaultLocalization.pages.redirect
+        const { base } = siteConfig.site
+        const page = pageData.params.page
+        return {
+          title, description,
+          frontmatter: {
+            layout: false,
+            head: [
+              ['script', { src: base + 'lang-redirect.js', 'data-page': page }],
+              ['meta', { 'http-equiv': 'refresh', content: `1; url=${base}br/${page}` }]
+            ]
+          }
+        }
+      }
       if (pageData.relativePath === 'index.md') {
         const { title, description } = defaultLocalization.pages.redirect
         return { title, description }

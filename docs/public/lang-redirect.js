@@ -1,5 +1,5 @@
 /**
- * Redireciona a raiz do site para o idioma preferido do navegador.
+ * Redireciona apenas a raiz e as páginas sem prefixo de idioma.
  *
  * Este é o equivalente client-side das regras do Netlify (netlify.toml).
  * As regras de edge só existem quando o site é publicado no Netlify; no
@@ -55,7 +55,10 @@
     }
   }
 
-  // Caminho relativo: a página raiz é servida em "<base>/" (ex. /LeonamMiiller/),
-  // então "./br/" resolve para "/LeonamMiiller/br/" independentemente do `base`.
-  location.replace('./' + route + '/')
+  // O script fica na raiz do site, inclusive quando a página está em uma subpasta.
+  var script = document.currentScript
+  var target = new URL('./' + route + '/' + (script.dataset.page || ''), script.src)
+  target.search = location.search
+  target.hash = location.hash
+  location.replace(target.href)
 })()

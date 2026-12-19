@@ -12,7 +12,7 @@ function getPageTemplates() {
 export default {
   paths() {
     const templates = getPageTemplates()
-    return localizedPaths().flatMap(({ params }) => {
+    const localized = localizedPaths().flatMap(({ params }) => {
       const pages = templates.map((template) => ({
         params: { ...params, page: template.slice(0, -'.md'.length) },
         content: `<!-- @include: @/site/pages/${template} -->`
@@ -25,5 +25,15 @@ export default {
       }))
       return [...pages, ...companies]
     })
+
+    // O GitHub Pages precisa de um HTML para cada acesso direto sem idioma.
+    // A raiz já é atendida por docs/index.md.
+    const pages = new Set(localized.map(({ params }) => params.page))
+    pages.delete('index')
+    const redirects = Array.from(pages, page => ({
+      params: { lang: 'auto', page },
+      content: ''
+    }))
+    return [...localized, ...redirects]
   }
 }

@@ -19,12 +19,17 @@
  _Desenvolvedor de Software_
 
 </pre>
+
+[Portfólio][site] · [Sobre mim][sobre] · [Contato][contato]
+
 </pre>
 </p>
 <br clear="left">
 
-
+---
 <!-- ------------------------------------------------------------------------------------------------------------------------ -->   
+
+**Currículo** · [Português][br] · [English][en] · [Español][es]
 
 <table>
  <tr>
@@ -34,54 +39,56 @@
 ### PERFIL
 #
     
-* **Telefone:** (45) 99844-6320
-* **E-mail:**	[Leonam.miiller@gmail.com](mailto:leonam.miiller@gmail.com)
-* **Github:** [LeonamMiiller](https://github.com/LeonamMiiller "Acessar perfil do Github")
-* **Linkedin:** [in/leonam-miiller][linkedin]
+* **Telefone:** +55 (45) 99844-6320
+* **E-mail:** [leonam.miiller@gmail.com](mailto:leonam.miiller@gmail.com)
+* **GitHub:** [LeonamMiiller](https://github.com/LeonamMiiller "Acessar perfil do GitHub")
+* **LinkedIn:** [in/leonam-miiller][linkedin]
+* **Portfólio:** [Início][site] · [Sobre mim][sobre] · [Contato][contato]
+* **Currículo:** [PT-BR][br] · [EN][en] · [ES][es]
 * **Endereço:** Cascavel-PR
 * **Nacionalidade:** Brasileiro
-* **Data Nascimento:** 20/04/1992
-* **Estado Civil:** Casado
+* **Data de nascimento:** 20/04/1992
+* **Estado civil:** Casado
 
 [linkedin]: https://www.linkedin.com/in/leonam-miiller "Acessar perfil do LinkedIn"
 
 ---
 
 ### OBJETIVO
-* Desenvolvedor de Software com experiência em Delphi, Flutter, APIs REST, bancos de dados e cloud. Busco atuar em projetos desafiadores onde possa contribuir com soluções escaláveis e continuar evoluindo tecnicamente.
+* Sou desenvolvedor de software sênior. Projeto aplicações web e mobile, modernizo sistemas legados e automatizo processos com Delphi, Java e Flutter.
 
-* Mantendo-me sempre atualizado por meio de cursos online, videoaulas, tutoriais e documentações oficiais.
+* Minha trajetória vai do suporte técnico à liderança de equipes de TI. Busco aliar desenvolvimento e liderança técnica em projetos de integração de sistemas. Também capacito equipes em arquitetura, testes e revisão de código com IA.
 
 ---
 
 ### HABILIDADES
 
-| [![Inglês       ][img-00]][linkedin] <br> Inglês        | [![Delphi   ][img-01]][linkedin] <br> Delphi   | [![PostgreSQL  ][img-02]][linkedin] <br> PostgreSQL      |
+| [![Git][img-00]][habilidades] <br> Git | [![REST API][img-01]][habilidades] <br> REST API | [![Dart/Flutter][img-02]][habilidades] <br> Dart/Flutter |
 |:-:|:-:|:-:|
-| [![Flutter      ][img-03]][linkedin] <br> Flutter       | [![Dart     ][img-04]][linkedin] <br> Dart     | [![API         ][img-05]][linkedin] <br> API REST        |
-| [![MySQL        ][img-06]][linkedin] <br> MySQL         | [![Java     ][img-07]][linkedin] <br> Java     | [![Angular     ][img-08]][linkedin] <br> Angular         |
-| [![Linux        ][img-09]][linkedin] <br> Linux         | [![Windows  ][img-10]][linkedin] <br> Windows  | [![Docker      ][img-11]][linkedin] <br> Docker          |
-| [![C# .NET Core ][img-12]][linkedin] <br> C# .NET Core  | [![MongoDB  ][img-13]][linkedin] <br> MongoDB  | [![VFP         ][img-14]][linkedin] <br> Visual Fox Pro  |
-| [![MS Azure     ][img-15]][linkedin] <br> MS Azure      | [![AWS      ][img-16]][linkedin] <br> AWS      | [![Jira        ][img-17]][linkedin] <br> Atlassian Jira  |
+| [![Delphi][img-03]][habilidades] <br> Delphi | [![Engenharia Reversa][img-04]][habilidades] <br> Engenharia Reversa | [![Java][img-05]][habilidades] <br> Java |
+| [![MySQL][img-06]][habilidades] <br> MySQL | [![C# .NET Core][img-07]][habilidades] <br> C# .NET Core | [![NodeJS][img-08]][habilidades] <br> NodeJS |
+| [![Claude AI][img-09]][habilidades] <br> Claude AI | [![Ingles][img-10]][habilidades] <br> Ingles | [![Gemini AI][img-11]][habilidades] <br> Gemini AI |
+| [![GraphQL][img-12]][habilidades] <br> GraphQL | [![AWS][img-13]][habilidades] <br> AWS | [![Linux][img-14]][habilidades] <br> Linux |
+| [![Mobile][img-15]][habilidades] <br> Mobile | [![MongoDB][img-16]][habilidades] <br> MongoDB | [![NextJS][img-17]][habilidades] <br> NextJS |
 
-[img-00]:https://img.icons8.com/color/64/talk-male.png
-[img-01]:https://img.icons8.com/color/64/delphi-ide.png
-[img-02]:https://img.icons8.com/color/64/postgreesql.png
-[img-03]:https://img.icons8.com/color/64/flutter.png
-[img-04]:https://img.icons8.com/color/64/dart.png
-[img-05]:https://img.icons8.com/color/64/api-settings.png
-[img-06]:https://img.icons8.com/color/64/mysql.png
-[img-07]:https://img.icons8.com/color/64/java-coffee-cup-logo.png
-[img-08]:https://img.icons8.com/color/64/angularjs.png
-[img-09]:https://img.icons8.com/color/64/linux-client.png
-[img-10]:https://img.icons8.com/color/64/windows-client.png
-[img-11]:https://img.icons8.com/color/64/docker.png
-[img-12]:https://img.icons8.com/color/64/c-sharp-logo.png
-[img-13]:https://img.icons8.com/color/64/mongodb.png
-[img-14]:https://img.icons8.com/color/64/fox.png
-[img-15]:https://img.icons8.com/color/64/azure-1.png
-[img-16]:https://img.icons8.com/color/64/amazon-web-services.png
-[img-17]:https://img.icons8.com/color/64/jira.png
+[img-00]:https://img.icons8.com/fluency/64/git.png
+[img-01]:https://img.icons8.com/fluency/64/api-settings.png
+[img-02]:https://img.icons8.com/color/64/flutter.png
+[img-03]:https://img.icons8.com/color/64/delphi-ide.png
+[img-04]:https://img.icons8.com/external-flaticons-flat-flat-icons/64/external-reverse-engineering-data-analytics-flaticons-flat-flat-icons.png
+[img-05]:https://img.icons8.com/fluency/64/java-coffee-cup-logo.png
+[img-06]:https://img.icons8.com/fluency/64/mysql-logo.png
+[img-07]:https://img.icons8.com/fluency/64/c-sharp-logo.png
+[img-08]:https://img.icons8.com/color/64/nodejs.png
+[img-09]:https://img.icons8.com/fluency/64/claude-ai.png
+[img-10]:https://img.icons8.com/fluency/64/talk-male.png
+[img-11]:https://img.icons8.com/fluency/64/gemini-ai.png
+[img-12]:https://img.icons8.com/fluency/64/graphql.png
+[img-13]:https://img.icons8.com/color/64/amazon-web-services.png
+[img-14]:https://img.icons8.com/fluency/64/linux-client.png
+[img-15]:https://img.icons8.com/fluency/64/hand-with-smartphone.png
+[img-16]:https://img.icons8.com/color/64/mongodb.png
+[img-17]:https://img.icons8.com/color/64/nextjs.png
 
 ---
 
@@ -101,66 +108,80 @@
 #
 
 #### ANALISTA DESENVOLVEDOR SÊNIOR | 08/2024 - 02/2026
-* **NSTECH** - São Bernardo dos Campo-SP
-  * Desenvolvi e mantive o sistema principal da empresa, utilizando Delphi/Pascal, OracleDB, NextJS e diversos frameworks 
-  * Conduzi treinamentos técnicos para a equipe de desenvolvimento, elevando a produtividade e padronizando práticas.
-  * Liderei a adoção de novas tecnologias e a implantação de planos de projetos.
+* **[NSTECH S.A][nstech]** - São Bernardo do Campo-SP
+  * Desenvolvi e mantive o sistema principal em Delphi 10.4, Spring4D e Oracle Database. Migrei todos os fluxos do módulo da minha equipe para o navegador com D2Bridge.
+  * Projetei e implementei a solução de LGPD que processava solicitações de titulares, incluindo anonimização de dados, controle de acesso e trilhas de auditoria.
+  * No novo projeto com Next.js, organizei um monorepo com submódulos Git. Treinei equipes no uso de IA para desenvolvimento, revisão de código e documentação. Após a adoção dessas práticas, o volume de entregas **mais que dobrou** em sprints de mesma duração.
 
 --- 
 
 #### ANALISTA DESENVOLVEDOR | 09/2023 - 08/2024
-* **MAKER SOLUÇÕES TECNOLÓGICAS** - Cascavel-PR
-  * Analisei e desenvolvi integrações entre diversos sistemas, melhorando a comunicação e o fluxo de dados entre plataformas.  
-  * Entreguei soluções de integração que otimizaram processos operacionais e reduziram retrabalho manual.
+* **[MAKER SOLUÇÕES TECNOLÓGICAS][maker]** - Cascavel-PR
+  * Desenvolvi um hub de mensageria em Java e Spring com APIs para consultar e atualizar dados em bancos SQL e NoSQL dos clientes. Usei **Reflection** em Java para gerar operações SQL dinamicamente. Transformei dados entre os formatos dos sistemas com Groovy, JOLT e Python.
+  * Criei formulários dinâmicos com React e JSON Forms e escrevi testes unitários e de integração para validar o hub.
 
 ---
 
 #### ANALISTA DESENVOLVEDOR SÊNIOR | 10/2020 - 04/2022
-* **LINX** - Cascavel-PR
-  * Desenvolvi soluções de software voltadas à melhoria de rotinas, processos e gestão, gerando maior eficiência operacional.  
-  * Atuei na evolução de sistemas existentes, contribuindo para a otimização de fluxos de trabalho e suporte à tomada de decisão.
+* **[LINX SISTEMAS E CONSULTORIA LTDA][linx]** - Cascavel-PR
+  * No Visual FoxPro, transferi o carregamento de grandes volumes de dados para threads auxiliares e integrei drivers e DLLs com Rust e FFI. Concebi e desenvolvi um sistema em Flutter e Dart, migrei os dados do sistema legado e treinei a equipe.
+  * Desenvolvi a interface do PDV para terminais Stone em C# e Xamarin. Adaptei as APIs em .NET Core e implementei acesso offline aos dados com sincronização periódica. Automatizei a publicação de versões com CI/CD no Azure, da compilação à entrega ao cliente, reduzindo a carga de trabalho do suporte.
 
 ---
 
-#### ANALISTA DESENVOLVEDOR | 05/2017 - 09/2020
-* **A3Q LABORATÓRIOS** - Cascavel-PR
-  * Fui responsável pelo desenvolvimento e manutenção do sistema principal da empresa, assegurando o funcionamento contínuo das operações.  
-  * Administrei servidores Linux, bancos de dados e o fluxo de dados da organização, garantindo estabilidade, segurança e disponibilidade.  
-  * Criei e melhorei rotinas de trabalho com novas tecnologias, além de desenvolver relatórios e fluxos de BI que apoiaram a gestão.  
-  * Prestei suporte técnico ao parque tecnológico, resolvendo incidentes e mantendo a infraestrutura operacional.
+#### DIRETOR DE TI E ANALISTA DESENVOLVEDOR | 05/2017 - 09/2020
+* **[A3Q LABORATÓRIOS LTDA][a3q]** - Cascavel-PR
+  * Como único profissional de TI, administrei a infraestrutura Linux, prestei suporte e modernizei o sistema laboratorial em Delphi 7.
+  * Com processamento paralelo, reduzi o tempo de execução das rotinas mais demoradas **de mais de oito horas para menos de cinco minutos**.
+  * Integrei equipamentos de análise ao sistema para eliminar a digitação de resultados. Nos processos automatizados, os erros caíram **cerca de 87%** e a produtividade dos técnicos **mais que triplicou**.
+  * Implementei cálculos e laudos conforme as normas ISO e a legislação brasileira. Criei relatórios em tempo real no Metabase para a diretoria.
 
 ---
 
 #### ANALISTA DE SISTEMAS | 08/2015 - 06/2016
-* **ECOCENTAUROS** - Ariquemes-RO
-  * Prestei suporte técnico aos clientes em todos os módulos do sistema, garantindo a resolução ágil de demandas.  
-  * Realizei a implantação e o treinamento de novos clientes, facilitando a adoção da solução e a redução de curva de aprendizado.  
-  * Desenvolvi e personalizei relatórios sob demanda, atendendo necessidades específicas de cada cliente.
+* **[ECOCENTAURO SISTEMAS INTELIGENTES][ecocentauros]** - Ariquemes-RO
+  * Analisei as necessidades dos clientes e criei relatórios em Crystal Reports e exportações para Excel.
+  * Desenvolvi ferramentas em Delphi 7 e Visual Basic para configurar parâmetros sem intervenção direta no banco, monitorar os serviços da SEFAZ para NF-e e NFC-e e automatizar backups.
+  * Configurei o sistema, migrei dados, treinei usuários e acompanhei presencialmente os primeiros dias de operação.
 
 ---
 
-#### GESTOR DEPARTAMENTO TI | 03/2013 - 04/2015
-* **CONCESSIONÁRIA RONDOMOTOS** - Ariquemes-RO
-  * Gerenciei a equipe de TI e administrei servidores Linux e sistemas em todas as lojas e matrizes da rede no Brasil.  
-  * Prestei suporte aos usuários e desenvolvi sistemas de apoio que criaram novas rotinas de trabalho, aumentando a eficiência operacional.  
-  * Garanti a estabilidade da infraestrutura tecnológica em múltiplas unidades, contribuindo para a continuidade dos negócios.
+#### GESTOR DO DEPARTAMENTO TI | 03/2013 - 04/2015
+* **[RONDO MOTOS LTDA][rondomotos]** - Ariquemes-RO
+  * Passei do suporte técnico de nível 1 ao desenvolvimento em seis meses e assumi a direção de TI seis meses depois.
+  * Desenvolvi sistemas internos para marketing, seguros, pós-venda e contabilidade, mantendo o atendimento aos usuários.
+  * Liderei a equipe de TI no Brasil e gerenciei servidores Linux e Windows, sistemas e dados de quatro matrizes e mais de 40 filiais em uma rede com **cerca de 60 pontos de venda**.
 
 ---
 
 ### REFERÊNCIAS
 
 * **Luiz R. A. F. Curado**
-  * **GitHub:** [cfarl](https://github.com/cfarl "Github Luiz Curado") 
-  * **Linkedin:** [in/luiz-reginaldo-curado](https://www.linkedin.com/in/luiz-reginaldo-curado "Linkedin Luiz Curado")
+  * **GitHub:** [cfarl](https://github.com/cfarl "GitHub Luiz Curado")
+  * **LinkedIn:** [in/luiz-reginaldo-curado](https://www.linkedin.com/in/luiz-reginaldo-curado "LinkedIn Luiz Curado")
   * Desenvolvedor / Arquiteto Java
 
 * **Adriano Moreira**
-  * **GitHub:** [adriano-moreira](https://github.com/adriano-moreira "Github Adriano Moreira")
-  * **Linkedin:** [in/moreira-adriano](https://www.linkedin.com/in/moreira-adriano "Linkedin Adriano Moreira")
-  * Analista Sr. Desenvolvedor
+  * **GitHub:** [adriano-moreira](https://github.com/adriano-moreira "GitHub Adriano Moreira")
+  * **LinkedIn:** [in/moreira-adriano](https://www.linkedin.com/in/moreira-adriano "LinkedIn Adriano Moreira")
+  * Analista Desenvolvedor Sênior
 
 <br>
 
   </td>
  </tr>
 </table>
+
+[site]: https://leonammiiller.github.io/LeonamMiiller/
+[sobre]: https://leonammiiller.github.io/LeonamMiiller/experience
+[contato]: https://leonammiiller.github.io/LeonamMiiller/contact
+[br]: https://leonammiiller.github.io/LeonamMiiller/br/curriculum
+[en]: https://leonammiiller.github.io/LeonamMiiller/en/curriculum
+[es]: https://leonammiiller.github.io/LeonamMiiller/es/curriculum
+[habilidades]: https://leonammiiller.github.io/LeonamMiiller/curriculum#skills
+[nstech]: https://leonammiiller.github.io/LeonamMiiller/experiences/nstech
+[maker]: https://leonammiiller.github.io/LeonamMiiller/experiences/maker
+[linx]: https://leonammiiller.github.io/LeonamMiiller/experiences/linx
+[a3q]: https://leonammiiller.github.io/LeonamMiiller/experiences/a3q
+[ecocentauros]: https://leonammiiller.github.io/LeonamMiiller/experiences/ecocentauros
+[rondomotos]: https://leonammiiller.github.io/LeonamMiiller/experiences/rondomotos
