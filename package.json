@@ -27,6 +27,7 @@
   "homepage": "https://github.com/LeonamMiiller/LeonamMiiller#readme",
   "devDependencies": {
     "@types/node": "^22.20.8",
+    "jspdf": "^4.2.1",
     "typescript": "^5.9.3",
     "vitepress": "^1.6.4"
   },

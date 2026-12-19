@@ -11,5 +11,5 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["docs/**/*.ts", "docs/**/*.mts", "docs/**/*.d.ts"]
+  "include": ["docs/**/*.ts", "docs/**/*.mts", "docs/**/*.d.ts", "docs/.vitepress/theme/pdf/*.ts"]
 }

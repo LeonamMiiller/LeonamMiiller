@@ -70,7 +70,6 @@
     },
     {
       "role": "Gerente de Departamento de TI",
-      "company": "Concesionaria Rondomotos",
       "location": "Ariquemes - RO, Brasil",
       "highlights": [
         "Pasé del soporte técnico de nivel 1 al desarrollo de software en seis meses y asumí la dirección de TI seis meses después.",
@@ -267,8 +266,8 @@
           ]
         },
         "a3q": {
-          "heading": "A3Q Laboratórios · Director de TI y Analista Desarrollador",
-          "intro": "Fui el único profesional de TI de A3Q Laboratórios. Compaginé la dirección del área con el desarrollo, la arquitectura de software, el análisis de datos, la seguridad de la información, la infraestructura y el soporte. Modernicé el sistema de laboratorio en Delphi 7, automaticé la recogida de resultados de instrumentos de análisis y desarrollé informes de BI para la toma de decisiones de la dirección.",
+          "heading": "A3Q Laboratórios Ltda · Director de TI y Analista Desarrollador",
+          "intro": "Fui el único profesional de TI de A3Q Laboratórios Ltda. Compaginé la dirección del área con el desarrollo, la arquitectura de software, el análisis de datos, la seguridad de la información, la infraestructura y el soporte. Modernicé el sistema de laboratorio en Delphi 7, automaticé la recogida de resultados de instrumentos de análisis y desarrollé informes de BI para la toma de decisiones de la dirección.",
           "sections": [
             {
               "heading": "Evolución del sistema y rendimiento",
@@ -299,8 +298,8 @@
           ]
         },
         "ecocentauros": {
-          "heading": "Ecocentauros · Analista de Sistemas",
-          "intro": "Analicé las necesidades de los clientes de Ecocentauros, desarrollé informes personalizados y creé aplicaciones para complementar el sistema principal. También participé en implantaciones para nuevos clientes, desde la configuración inicial hasta los primeros días de funcionamiento, y presté soporte presencial.",
+          "heading": "Ecocentauro Sistemas Inteligentes · Analista de Sistemas",
+          "intro": "Analicé las necesidades de los clientes de Ecocentauro Sistemas Inteligentes, desarrollé informes personalizados y creé aplicaciones para complementar el sistema principal. También participé en implantaciones para nuevos clientes, desde la configuración inicial hasta los primeros días de funcionamiento, y presté soporte presencial.",
           "sections": [
             {
               "heading": "Análisis de necesidades e informes personalizados",
@@ -324,7 +323,7 @@
           ]
         },
         "rondomotos": {
-          "heading": "Concesionaria Rondomotos · Gerente del Departamento de TI",
+          "heading": "Rondo Motos LTDA · Gerente del Departamento de TI",
           "intro": "Empecé en soporte técnico de nivel 1, pasé a desarrollo a los seis meses y asumí la dirección del departamento de TI seis meses después. Como responsable del área, dirigí al equipo técnico de la red en Brasil y seguí prestando soporte y desarrollando sistemas internos.",
           "sections": [
             {
@@ -375,6 +374,32 @@
       "intro": "¡Hablemos! Elige el canal que prefieras:"
     },
     "curriculum": {
+      "pdf": {
+        "download": "Descargar currículum en PDF",
+        "error": "No se pudo generar el PDF. Inténtalo de nuevo.",
+        "filename": "Curriculum",
+        "profiles": "Perfil y redes",
+        "portfolio": "Portafolio completo",
+        "technologies": "Tecnologías",
+        "experience": "Experiencia profesional",
+        "competencies": "Competencias",
+        "tools": "Herramientas",
+        "results": "Resultados",
+        "details": "Experiencias completas",
+        "strengths": [
+          "Arquitectura de software",
+          "Integración de sistemas",
+          "Automatización de procesos",
+          "Pruebas y revisión de código",
+          "Infraestructura y DevOps",
+          "Liderazgo de equipos"
+        ],
+        "outcomes": [
+          "NSTECH • Volumen de entregas tras adoptar la IA en sprints de igual duración.",
+          "A3Q • Reducción de errores tras automatizar el registro de resultados de laboratorio.",
+          "A3Q • Tiempo de ejecución de procesos que antes tardaban más de ocho horas."
+        ]
+      },
       "title": "Currículum — Leonam Miiller",
       "description": "Experiencia profesional, habilidades, formación y datos personales de Leonam Miiller.",
       "heading": "Currículum",

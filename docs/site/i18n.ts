@@ -10,7 +10,7 @@ const translations = [
   { lang: 'br', localeCode: 'pt-BR', overrides: ptBRTexts },
   { lang: 'en', localeCode: 'en-US', overrides: enTexts },
   { lang: 'es', localeCode: 'es-ES', overrides: esTexts }
-] satisfies { lang: string; localeCode: string; overrides: LocalizationOverrides }[]
+] satisfies { lang: string; localeCode: 'pt-BR' | 'en-US' | 'es-ES'; overrides: LocalizationOverrides }[]
 
 function isObject(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === 'object' && !Array.isArray(value)

@@ -1,3 +1,5 @@
+import { h } from 'vue'
+import PdfButton from './components/PdfButton.vue'
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 
@@ -18,6 +20,9 @@ import './styles/components.css'
 
 export default {
   extends: DefaultTheme,
+  Layout: () => h(DefaultTheme.Layout, null, {
+    'nav-bar-content-after': () => h(PdfButton)
+  }),
   enhanceApp({ app }) {
     // Componentes disponíveis em todos os idiomas via páginas Markdown.
     app.component('Hero', Hero)

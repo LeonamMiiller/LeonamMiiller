@@ -17,7 +17,7 @@
   "skills": {
     "english": "English",
     "portuguese": "Portuguese",
-    "spanish": "Espanhol",
+    "spanish": "Spanish",
     "rea": "Reverse Engineering",
     "git": "Git",
     "delphi": "Delphi",
@@ -71,22 +71,23 @@
     },
     {
       "id": "a3q",
-      "company": "A3Q Laboratórios",
+      "company": "A3Q Laboratórios Ltda",
       "sidebarLabel": "A3Q",
       "period": "05/2017 – 09/2020",
       "highlights": []
     },
     {
       "id": "ecocentauros",
-      "company": "Ecocentauros",
+      "company": "Ecocentauro Sistemas Inteligentes",
+      "sidebarLabel": "Ecocentauro",
       "period": "08/2015 – 06/2016",
       "highlights": []
     },
     {
       "id": "rondomotos",
-      "sidebarLabel": "Rondomotos",
+      "sidebarLabel": "Rondo Motos",
       "role": "",
-      "company": "",
+      "company": "Rondo Motos LTDA",
       "location": "",
       "period": "03/2013 – 04/2015",
       "highlights": []
@@ -306,8 +307,8 @@
           ]
         },
         "a3q": {
-          "heading": "A3Q Laboratórios · IT Director and Software Development Analyst",
-          "intro": "I was the sole IT professional at A3Q Laboratórios. I led IT while handling development, software architecture, data analysis, information security, infrastructure, and support. I modernized the Delphi 7 laboratory system, automated the collection of instrument results, and developed BI reports to support leadership decisions.",
+          "heading": "A3Q Laboratórios Ltda · IT Director and Software Development Analyst",
+          "intro": "I was the sole IT professional at A3Q Laboratórios Ltda. I led IT while handling development, software architecture, data analysis, information security, infrastructure, and support. I modernized the Delphi 7 laboratory system, automated the collection of instrument results, and developed BI reports to support leadership decisions.",
           "sections": [
             {
               "heading": "System modernization and performance",
@@ -338,8 +339,8 @@
           ]
         },
         "ecocentauros": {
-          "heading": "Ecocentauros · Systems Analyst",
-          "intro": "I analyzed customer needs at Ecocentauros, developed custom reports, and built applications to extend the core system. I also helped deploy the system for new customers, from initial configuration through the first days of operation, and provided on-site technical support.",
+          "heading": "Ecocentauro Sistemas Inteligentes · Systems Analyst",
+          "intro": "I analyzed customer needs at Ecocentauro Sistemas Inteligentes, developed custom reports, and built applications to extend the core system. I also helped deploy the system for new customers, from initial configuration through the first days of operation, and provided on-site technical support.",
           "sections": [
             {
               "heading": "Requirements analysis and custom reporting",
@@ -363,7 +364,7 @@
           ]
         },
         "rondomotos": {
-          "heading": "Rondomotos Dealership · IT Department Manager",
+          "heading": "Rondo Motos LTDA · IT Department Manager",
           "intro": "I started in level 1 technical support, moved into a developer role after six months, and took charge of the IT department six months later. As manager, I led the chain's technical team in Brazil and continued to provide support and develop internal systems.",
           "sections": [
             {
@@ -414,6 +415,59 @@
       "intro": "Let's talk! Pick the channel you prefer:"
     },
     "curriculum": {
+      "pdf": {
+        "download": "Download résumé (PDF)",
+        "error": "Could not generate the PDF. Please try again.",
+        "filename": "Resume",
+        "profiles": "Profiles",
+        "portfolio": "Portfolio",
+        "technologies": "Technologies",
+        "experience": "Professional experience",
+        "competencies": "Core skills",
+        "tools": "Tools",
+        "results": "Results",
+        "details": "Full experience",
+        "strengths": [
+          "Software architecture",
+          "Systems integration",
+          "Process automation",
+          "Testing and code review",
+          "Infrastructure and DevOps",
+          "Team leadership"
+        ],
+        "outcomes": [
+          "NSTECH • Delivery volume after adopting AI, comparing sprints of equal length.",
+          "A3Q • Fewer errors after automating lab data entry.",
+          "A3Q • Runtime for jobs that previously took more than eight hours."
+        ],
+        "metrics": [
+          "> 2×",
+          "≈ 87%",
+          "< 5 min"
+        ],
+        "website": "https://leonammiiller.github.io/LeonamMiiller/",
+        "toolGroups": {
+          "framework": "Spring, Spring4D, .NET Core, D2Bridge, React, Flutter",
+          "database": "Oracle, PostgreSQL, MySQL, MongoDB, Redis",
+          "cloud": "Linux, Azure, Docker, Kubernetes, Git"
+        },
+        "technologyIds": [
+          "delphi",
+          "flutter",
+          "java",
+          "postgresql",
+          "linux",
+          "docker",
+          "azure",
+          "angularjs",
+          "csharp"
+        ],
+        "languages": [
+          "portuguese",
+          "english",
+          "spanish"
+        ]
+      },
       "title": "Resume — Leonam Miiller",
       "description": "Professional experience, skills, education and personal details of Leonam Miiller.",
       "heading": "Resume",
