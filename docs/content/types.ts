@@ -5,7 +5,7 @@
  * idiomas. Nenhum dado concreto vive aqui: apenas tipos.
  *
  * Princípios SOLID aplicados:
- * - ISP: interfaces pequenas e específicas (Skill, Experience, Project...)
+ * - ISP: interfaces pequenas e específicas (Skill, Experience, Education...)
  *        em vez de um único objeto monolítico.
  * - LSP: qualquer idioma que implemente `PortfolioContent` é substituível
  *        por outro em qualquer página ou componente.
@@ -25,8 +25,10 @@ export interface Skill {
 }
 
 export interface Experience {
+  id: string
   role: string
   company: string
+  sidebarLabel?: string
   location: string
   /** Período já formatado, ex.: "08/2024 – 02/2026". */
   period: string
@@ -41,18 +43,6 @@ export interface Education {
   institution: string
   location: string
   description: string
-}
-
-export interface Project {
-  name: string
-  description: string
-  /** URL do repositório no GitHub. */
-  url: string
-  /** Linguagem principal, ex.: "Delphi", "C#". */
-  language?: string
-  stars: number
-  /** Tags temáticas, ex.: "Reverse Engineering". */
-  topics: string[]
 }
 
 export interface Reference {
@@ -110,14 +100,12 @@ export interface UiTexts {
   }
   hero: {
     ctaResume: string
-    ctaProjects: string
     ctaContact: string
   }
   labels: {
     skills: string
     experience: string
     education: string
-    projects: string
     references: string
     personalData: string
     objective: string
@@ -129,9 +117,7 @@ export interface UiTexts {
     nationality: string
     birthDate: string
     maritalStatus: string
-    stars: string
     viewAll: string
-    viewProject: string
     /** CTA do card de idioma na página raiz, ex.: "Acessar". */
     openLanguage: string
   }
@@ -162,10 +148,10 @@ export interface PortfolioContent {
   skills: Skill[]
   experience: Experience[]
   education: Education[]
-  projects: Project[]
   references: Reference[]
   contact: ContactInfo
   ui: UiTexts
+  pages: Localization['pages']
 }
 
 /**
@@ -185,7 +171,6 @@ export interface Localization {
   skills: Record<string, string>
   experience: Experience[]
   education: Education[]
-  projects: Project[]
   references: Reference[]
   contact: ContactInfo
   ui: UiTexts

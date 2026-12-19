@@ -1,14 +1,10 @@
 <script setup lang="ts">
-import { usePortfolio } from '../composables/usePortfolio'
-
-const props = defineProps<{ lang: string }>()
-
-const { content } = usePortfolio(() => props.lang)
+defineProps<{ paragraphs: string[] }>()
 </script>
 
 <template>
   <div class="pf-summary">
-    <p v-for="(paragraph, index) in content.profile.summary" :key="index">
+    <p v-for="(paragraph, index) in paragraphs" :key="index">
       {{ paragraph }}
     </p>
   </div>

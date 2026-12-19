@@ -1,11 +1,12 @@
 {
   "description": "Portafolio y currículum de Leonam Miiller — Desarrollador de Software en Cascavel-PR, Brasil.",
   "profile": {
-    "role": "Desarrollador de Software",
-    "tagline": "Soluciones escalables con Delphi, Flutter, APIs REST y cloud.",
+    "role": "Desarrollador de software sénior",
+    "tagline": "Diseño y modernizo sistemas, integro aplicaciones y automatizo procesos. Mi trayectoria abarca desde el soporte técnico hasta la dirección de equipos de TI.",
     "summary": [
-      "Soy Desarrollador de Software con experiencia en Delphi, Flutter, APIs REST, bases de datos y cloud. Trabajo en proyectos desafiantes donde puedo aportar soluciones escalables y seguir evolucionando técnicamente.",
-      "Me mantengo siempre actualizado mediante cursos en línea, video clases, tutoriales y documentación oficial."
+      "Empecé mi carrera en el soporte técnico, pasé al desarrollo de software y asumí la dirección de equipos de TI. Incluso en puestos de gestión, seguí programando y trabajando directamente con clientes y usuarios, desde el análisis de sus necesidades hasta la implantación de los sistemas y la formación de quienes los utilizan.",
+      "A lo largo de mi trayectoria, he diseñado aplicaciones web y móviles, modernizado sistemas heredados, creado API para conectar sistemas e integrado equipos de laboratorio con el software de análisis. Con Delphi, Java, Flutter y otras tecnologías, he automatizado tareas manuales y reducido el tiempo de procesamiento de grandes volúmenes de datos.",
+      "También he administrado infraestructuras Linux, automatizado la entrega de software en la nube y desarrollado soluciones para proteger los datos personales. Comparto esta experiencia impartiendo formación sobre arquitectura de software, pruebas y uso de la IA en el desarrollo y la revisión de código."
     ]
   },
   "personal": {
@@ -23,44 +24,48 @@
       "role": "Analista Desarrollador Senior",
       "location": "São Bernardo do Campo - SP, Brasil",
       "highlights": [
-        "Desarrollé y mantuve el sistema principal de la empresa utilizando Delphi/Pascal, OracleDB, NextJS y diversos frameworks.",
-        "Capacité técnicamente al equipo de desarrollo, aumentando la productividad y estandarizando prácticas.",
-        "Lideré la adopción de nuevas tecnologías y la implementación de planes de proyectos."
+        "Desarrollé el sistema principal en Delphi 10.4 con Spring4D y Oracle Database. Migré a la web todos los flujos del módulo de mi equipo con D2Bridge.",
+        "Diseñé e implementé la solución para tramitar solicitudes de titulares de datos conforme a la LGPD brasileña, con anonimización, control de acceso y registros de auditoría.",
+        "Organicé el nuevo proyecto en un monorepo con submódulos de Git para que los equipos pudieran compartir componentes y mantener ciclos de entrega independientes.",
+        "Formé a los equipos en el uso de IA para desarrollo, revisión de código y documentación. Tras adoptar estas prácticas, los equipos entregaron más del doble de trabajo en sprints de igual duración."
       ]
     },
     {
       "role": "Analista Desarrollador",
       "location": "Cascavel - PR, Brasil",
       "highlights": [
-        "Analicé y desarrollé integraciones entre diversos sistemas, mejorando la comunicación y el flujo de datos entre plataformas.",
-        "Entregué soluciones de integración que optimizaron procesos operativos y redujeron el retrabajo manual."
+        "Desarrollé un sistema central de mensajería en Java y Spring con API para consultar y actualizar datos en bases SQL y NoSQL de los clientes.",
+        "Utilicé Reflection en Java para generar sentencias SQL dinámicamente y transformé datos entre sistemas con Groovy, JOLT y Python.",
+        "Creé formularios dinámicos con React y JSON Forms y escribí pruebas unitarias y de integración para el sistema de mensajería."
       ]
     },
     {
       "role": "Analista Desarrollador Senior",
       "location": "Cascavel - PR, Brasil",
       "highlights": [
-        "Desarrollé soluciones de software orientadas a mejorar rutinas, procesos y gestión, generando mayor eficiencia operativa.",
-        "Participé en la evolución de sistemas existentes, contribuyendo a optimizar flujos de trabajo y apoyar la toma de decisiones."
+        "Trasladé la carga de datos a hilos secundarios para mantener la fluidez de la interfaz en Visual FoxPro e integré controladores y DLL mediante Rust y FFI.",
+        "Diseñé y desarrollé un nuevo sistema en Flutter y Dart, migré los datos de Visual FoxPro y formé al equipo.",
+        "Desarrollé la interfaz del punto de venta para terminales Stone en C# y Xamarin, adapté las API en .NET Core e implementé el acceso sin conexión y la sincronización periódica de datos.",
+        "Automaticé el proceso de publicación con CI/CD en Azure, desde la compilación hasta la entrega al cliente, y reduje la carga de trabajo del equipo de soporte."
       ]
     },
     {
       "role": "Analista Desarrollador",
       "location": "Cascavel - PR, Brasil",
       "highlights": [
-        "Fui responsable del desarrollo y mantenimiento del sistema principal de la empresa, asegurando el funcionamiento continuo de las operaciones.",
-        "Administré servidores Linux, bases de datos y el flujo de datos de la organización, garantizando estabilidad, seguridad y disponibilidad.",
-        "Creé y mejoré rutinas de trabajo con nuevas tecnologías, además de desarrollar reportes y flujos de BI que apoyaron la gestión.",
-        "Brindé soporte técnico al parque tecnológico, resolviendo incidentes y manteniendo la infraestructura operativa."
+        "Como único profesional de TI, dirigí el área, administré la infraestructura Linux y modernicé el sistema de laboratorio en Delphi 7.",
+        "Con el procesamiento en paralelo, reduje de más de ocho horas a menos de cinco minutos el tiempo de ejecución de las tareas más largas.",
+        "Integré los equipos con el sistema para eliminar la introducción manual de resultados. En los procesos automatizados, los errores disminuyeron alrededor de un 87 % y la productividad de los técnicos se multiplicó por más de tres.",
+        "Implementé cálculos e informes de laboratorio conforme a las normas ISO y la legislación brasileña, y creé informes en tiempo real para la dirección en Metabase."
       ]
     },
     {
       "role": "Analista de Sistemas",
       "location": "Ariquemes - RO, Brasil",
       "highlights": [
-        "Brindé soporte técnico a los clientes en todos los módulos del sistema, asegurando la resolución ágil de demandas.",
-        "Realicé la implantación y la capacitación de nuevos clientes, facilitando la adopción de la solución y reduciendo la curva de aprendizaje.",
-        "Desarrollé y personalicé reportes bajo demanda, atendiendo necesidades específicas de cada cliente."
+        "Analicé las necesidades de los clientes y creé informes personalizados en Crystal Reports y exportaciones a Excel.",
+        "Desarrollé herramientas en Delphi 7 y Visual Basic para ajustar parámetros sin acceder directamente a la base de datos, supervisar los servicios de facturación electrónica de la SEFAZ y automatizar las copias de seguridad.",
+        "Implanté el sistema para nuevos clientes, migré datos, formé a los usuarios y presté soporte presencial durante los primeros días de operación."
       ]
     },
     {
@@ -68,9 +73,9 @@
       "company": "Concesionaria Rondomotos",
       "location": "Ariquemes - RO, Brasil",
       "highlights": [
-        "Gestioné el equipo de TI y administré servidores Linux y sistemas en todas las tiendas y sedes de la red en Brasil.",
-        "Atendí a los usuarios y desarrollé sistemas de apoyo que crearon nuevas rutinas de trabajo, aumentando la eficiencia operativa.",
-        "Garanticé la estabilidad de la infraestructura tecnológica en múltiples unidades, contribuyendo a la continuidad del negocio."
+        "Pasé del soporte técnico de nivel 1 al desarrollo de software en seis meses y asumí la dirección de TI seis meses después.",
+        "Desarrollé sistemas internos para marketing, seguros de venta, posventa y contabilidad, sin dejar de prestar soporte a los usuarios.",
+        "Dirigí el equipo de TI en Brasil y gestioné servidores Linux y Windows, sistemas y datos de cuatro sedes principales y más de 40 sucursales en una red de unos 60 puntos de venta."
       ]
     }
   ],
@@ -81,51 +86,6 @@
       "institution": "Facultad Univel",
       "location": "Cascavel - PR, Brasil",
       "description": "Desarrollar competencias para analizar las necesidades y demandas de la sociedad, construir soluciones que exploren y apliquen los recursos de informática y de nuevas tecnologías, actuar con principios éticos y promover el desarrollo humano."
-    }
-  ],
-  "projects": [
-    {
-      "description": "Editor de archivos *.sdt de Metal Gear Solid 3 / Collection HD.",
-      "topics": [
-        "Herramientas",
-        "Ingeniería inversa",
-        "PS3"
-      ]
-    },
-    {
-      "description": "Patch de disco único DVD9 para Onimusha: Dawn of Dreams (USA) — SLUS-211.80."
-    },
-    {
-      "description": "Editor de texturas *.ctxr de Metal Gear Solid 3 / Collection HD (PS3).",
-      "topics": [
-        "Herramientas",
-        "Ingeniería inversa",
-        "PS3"
-      ]
-    },
-    {
-      "description": "Visor de modelos EMD de Resident Evil 1.5/2.",
-      "topics": [
-        "Herramientas",
-        "Ingeniería inversa"
-      ]
-    },
-    {
-      "description": "Colección de herramientas para ingeniería y modding de juegos de PlayStation 2.",
-      "topics": [
-        "PS2",
-        "Herramientas"
-      ]
-    },
-    {
-      "description": "Patch DVD9 → DVD5 para Midnight Club 3: DUB Edition Remix, incluyendo una versión FAT32 más pequeña para OPL."
-    },
-    {
-      "description": "Extractor e insertor experimental de paquetes de Unreal Engine (XXX).",
-      "topics": [
-        "Herramientas",
-        "Unreal Engine"
-      ]
     }
   ],
   "references": [
@@ -149,9 +109,6 @@
         "text": "Currículum"
       },
       {
-        "text": "Proyectos"
-      },
-      {
         "text": "Contacto"
       }
     ],
@@ -161,14 +118,12 @@
     },
     "hero": {
       "ctaResume": "Ver currículum",
-      "ctaProjects": "Ver proyectos",
       "ctaContact": "Contáctame"
     },
     "labels": {
       "skills": "Habilidades",
       "experience": "Experiencia",
       "education": "Formación",
-      "projects": "Proyectos",
       "references": "Referencias",
       "personalData": "Datos personales",
       "objective": "Objetivo",
@@ -180,9 +135,7 @@
       "nationality": "Nacionalidad",
       "birthDate": "Fecha de nacimiento",
       "maritalStatus": "Estado civil",
-      "stars": "estrellas",
       "viewAll": "Ver todo",
-      "viewProject": "Ver proyecto",
       "openLanguage": "Entrar"
     },
     "categories": {
@@ -209,6 +162,194 @@
     }
   },
   "pages": {
+    "experience": {
+      "title": "Experiencia profesional en detalle",
+      "description": "Proyectos, responsabilidades y resultados a lo largo de mi trayectoria profesional.",
+      "heading": "Experiencia profesional en detalle",
+      "companyIndex": "Empresas",
+      "backToCurriculum": "Volver a la sección de experiencia",
+      "linkLabel": "Ver detalles",
+      "companies": {
+        "nstech": {
+          "heading": "NSTECH S.A · Analista Desarrollador Sénior",
+          "intro": "Desarrollé y mantuve el sistema principal de NSTECH con Delphi 10.4, Spring4D y Oracle Database. Me encargué de la arquitectura y la implementación de la solución para la LGPD y dirigí la migración al navegador del módulo de mi equipo. También contribuí a un nuevo proyecto con Vite, Next.js, APIs REST, GraphQL y Oracle Database, donde organicé el trabajo de varios equipos en un monorepositorio.",
+          "sections": [
+            {
+              "heading": "Adecuación a la LGPD",
+              "paragraphs": [
+                "Fui el único responsable del diseño técnico, la arquitectura y el desarrollo de la solución para la Ley General de Protección de Datos de Brasil (LGPD) en el sistema principal. La solución recibía solicitudes del flujo de atención a los titulares, desarrollado por otro equipo, y las procesaba según los requisitos de cada operación. Implementé la anonimización de datos, el control de acceso, los registros de auditoría y el procesamiento de solicitudes de los titulares.",
+                "La solución se puso en producción y contribuyó a resolver un problema que ya había llevado a clientes a afrontar reclamaciones de indemnización ante los tribunales."
+              ]
+            },
+            {
+              "heading": "Migración de Delphi de escritorio a la web",
+              "paragraphs": [
+                "Migré al navegador todos los flujos del módulo de mi equipo con Delphi y D2Bridge. El principal reto técnico fue adaptar muchos componentes para que se renderizaran en HTML y CSS, lo que permitió a los usuarios realizar en el navegador las operaciones que antes hacían en la aplicación de escritorio.",
+                "También corregí problemas en componentes internos, utilicé class helpers en Delphi y apliqué RTTI para crear instancias de forma dinámica."
+              ]
+            },
+            {
+              "heading": "Organización de repositorios y reutilización de componentes",
+              "paragraphs": [
+                "Me encargué de organizar el repositorio del nuevo proyecto, que recibía aportaciones simultáneas de varios equipos. Implanté un monorepositorio con submódulos Git que adoptaron todos los equipos. La estructura permitió mantener privado el repositorio principal, publicar los módulos seleccionados y respetar los permisos de acceso, las tecnologías y los ciclos de publicación de cada equipo.",
+                "Los componentes compartidos se reutilizaban en distintos proyectos desde sus propios repositorios. El monorepositorio registraba el commit exacto de cada submódulo para reproducir la misma combinación de versiones. Los equipos podían inicializar solo los módulos necesarios o reunir el código en un único árbol de carpetas para compilaciones integradas y análisis en editores y herramientas de IA."
+              ]
+            },
+            {
+              "heading": "Ingeniería de software, formación y adopción de IA",
+              "paragraphs": [
+                "Tanto en el sistema principal en Delphi como en el nuevo proyecto, apliqué arquitectura en capas, SOLID, Clean Code, Clean Architecture, inyección de dependencias, pruebas unitarias y de integración y ORM. Implementé procesamiento asíncrono con pools de hilos o un bucle de eventos, según el soporte del lenguaje.",
+                "Colaboré con QA, Product Owners y dirección en ambos proyectos e impartí formación para varios equipos, adaptada a perfiles técnicos y directivos. Las sesiones técnicas también cubrieron Spring4D, bases de datos, class helpers en Delphi y la gestión de la documentación técnica y la wiki.",
+                "Introduje el uso de IA en el desarrollo, la revisión de código y la documentación del código y de la wiki, siguiendo los criterios de evaluación de la empresa. Los equipos adoptaron varias prácticas de la formación, especialmente el uso de IA. Tras adoptar este flujo, el volumen de entregas se multiplicó por más de dos en sprints de la misma duración."
+              ]
+            }
+          ]
+        },
+        "maker": {
+          "heading": "Maker Soluções Tecnológicas · Analista Desarrollador",
+          "intro": "Trabajé en el equipo principal de desarrollo de Maker Soluções Tecnológicas, donde desarrollé en Java un hub de mensajería para integrar sistemas. Creé APIs para consultar y actualizar datos en las bases de los clientes, implementé transformaciones entre formatos y desarrollé interfaces dinámicas en React.",
+          "sections": [
+            {
+              "heading": "APIs de integración y transformación de datos",
+              "paragraphs": [
+                "Desarrollé integraciones bidireccionales. En las consultas GET, el hub obtenía datos de la base del cliente mediante SQL u ORM, procesaba los registros con Reflection en Java y devolvía los resultados a través de la API.",
+                "En operaciones POST, PUT, PATCH y DELETE, el hub recibía las solicitudes, aplicaba las transformaciones necesarias con Java, scripts Groovy, JOLT o Python y ejecutaba la operación en la base de destino. En bases relacionales, utilicé Reflection en Java para construir operaciones SQL dinámicamente. El acceso a las APIs se controlaba mediante tokens, claves y permisos."
+              ]
+            },
+            {
+              "heading": "Arquitectura y soporte para distintas bases de datos",
+              "paragraphs": [
+                "Desarrollé con Spring, Hibernate y JDBC y usé Flyway para gestionar migraciones de bases de datos. Trabajé con integraciones en entornos relacionales y NoSQL, como MySQL, MariaDB, PostgreSQL, Oracle Database y MongoDB. También utilicé Redis, Elasticsearch y Grafana en el proyecto.",
+                "Apliqué arquitectura en capas, SOLID, Clean Code, Clean Architecture, inyección de dependencias y ORM. Implementé procesamiento asíncrono con pools de hilos o un bucle de eventos, según el soporte del lenguaje, y escribí pruebas unitarias y de integración para validar el comportamiento del hub."
+              ]
+            },
+            {
+              "heading": "Interfaces dinámicas y documentación",
+              "paragraphs": [
+                "Desarrollé interfaces React con JSON Forms, usando definiciones de datos y de interfaz para generar formularios y componentes dinámicamente. También adopté nuevas formas de organizar y registrar la documentación técnica en la wiki del proyecto."
+              ]
+            }
+          ]
+        },
+        "linx": {
+          "heading": "Linx Sistemas e Consultoria Ltda · Analista Desarrollador Sénior",
+          "intro": "Desarrollé y mantuve el sistema heredado de Linx Sistemas e Consultoria Ltda en Visual FoxPro, donde implementé procesamiento multihilo e interoperabilidad con Rust. Después, concebí y desarrollé un nuevo sistema en Flutter y Dart. También fui responsable del frontend de un punto de venta para terminales Stone, amplié APIs compartidas con una aplicación Angular y automaticé la publicación de versiones en Azure.",
+          "sections": [
+            {
+              "heading": "Procesamiento multihilo e integración con Rust",
+              "paragraphs": [
+                "Implementé procesamiento multihilo en pantallas e informes que necesitaban cargar grandes lotes de datos. La carga se ejecutaba en un hilo separado, dejando libre el hilo principal para mantener la capacidad de respuesta de la interfaz.",
+                "Usé Rust con una interfaz de funciones foráneas (FFI) para integrar Visual FoxPro con controladores y DLL que requerían una capa de interoperabilidad. También impartí formación sobre SOLID, Clean Code y Clean Architecture."
+              ]
+            },
+            {
+              "heading": "Creación del sistema en Flutter y Dart",
+              "paragraphs": [
+                "Concebí y desarrollé el nuevo sistema en Flutter y Dart. Apliqué arquitectura en capas, SOLID, Clean Code, Clean Architecture, inyección de dependencias y ORM. Implementé procesamiento asíncrono con un bucle de eventos, control de acceso, informes de BI y widgets personalizados.",
+                "También migré los datos del sistema heredado en Visual FoxPro y formé al equipo en Dart y en el desarrollo con Flutter."
+              ]
+            },
+            {
+              "heading": "Punto de venta en terminales Stone y desarrollo de APIs",
+              "paragraphs": [
+                "Fui responsable del frontend en C# con Xamarin de una aplicación de punto de venta que funcionaba directamente en terminales inteligentes de pago de Stone. Creé y adapté APIs en el backend C# y .NET Core para atender los flujos de la aplicación.",
+                "Implementé mecanismos para proteger la información y mantenerla disponible durante el funcionamiento sin conexión. Organicé la sincronización periódica para limitar la carga del terminal mientras se sincronizaban los pagos con tarjeta.",
+                "También mantuve el backend compartido, desarrollé nuevas funciones e implementé procesos en un frontend Angular que consumía las mismas APIs."
+              ]
+            },
+            {
+              "heading": "CI/CD, servidores y escalabilidad",
+              "paragraphs": [
+                "Implanté pipelines de CI/CD en Azure y automaticé el proceso desde la compilación hasta la entrega al cliente. Las versiones se entregaban con mayor rapidez y fiabilidad, con menos carga de soporte y menos tiempo de coordinación para la dirección.",
+                "Administré accesos y permisos en servidores Linux y usé Docker y Kubernetes para gestionar la escalabilidad de los procesos en contenedores."
+              ]
+            }
+          ]
+        },
+        "a3q": {
+          "heading": "A3Q Laboratórios · Director de TI y Analista Desarrollador",
+          "intro": "Fui el único profesional de TI de A3Q Laboratórios. Compaginé la dirección del área con el desarrollo, la arquitectura de software, el análisis de datos, la seguridad de la información, la infraestructura y el soporte. Modernicé el sistema de laboratorio en Delphi 7, automaticé la recogida de resultados de instrumentos de análisis y desarrollé informes de BI para la toma de decisiones de la dirección.",
+          "sections": [
+            {
+              "heading": "Evolución del sistema y rendimiento",
+              "paragraphs": [
+                "Asumí el mantenimiento del sistema heredado en Delphi 7, corregí problemas y refactoricé gran parte del código para separar responsabilidades y facilitar el mantenimiento. Apliqué arquitectura en capas, SOLID, Clean Code, Clean Architecture, inyección de dependencias y ORM.",
+                "Implementé procesamiento asíncrono multihilo en rutinas que procesaban millones de solicitudes en el hilo principal. En los casos más lentos, el tiempo de ejecución pasó de más de ocho horas a menos de cinco minutos. Finanzas fue uno de los departamentos más beneficiados, y los laboratorios de Fisicoquímica y Microbiología también ahorraron tiempo de procesamiento."
+              ]
+            },
+            {
+              "heading": "Integración de equipos y automatización de laboratorio",
+              "paragraphs": [
+                "Integré equipos de análisis fisicoquímico y microbiológico mediante puertos serie, controladores DLL o importaciones de texto y CSV, según la interfaz de cada instrumento. Automaticé el registro de resultados que antes introducían a mano los técnicos e impartí formación sobre las integraciones y los nuevos flujos de trabajo.",
+                "En los procesos automatizados, los errores se redujeron aproximadamente un 87%, según los registros de ajustes y ediciones y el historial de versiones de los informes. La productividad de los técnicos se multiplicó por más de tres, según el tiempo de uso registrado en el sistema de captura de datos."
+              ]
+            },
+            {
+              "heading": "Cálculos de laboratorio, informes de análisis y BI",
+              "paragraphs": [
+                "Implementé cálculos de laboratorio y desarrollé informes de análisis de acuerdo con las normas ISO y los requisitos de la legislación brasileña aplicables a cada análisis. Creé informes dinámicos en Metabase para que el CEO y la dirección siguieran los datos en tiempo real. El acceso a información actualizada redujo el tiempo de consulta y agilizó la toma de decisiones."
+              ]
+            },
+            {
+              "heading": "Infraestructura, seguridad y soporte",
+              "paragraphs": [
+                "Administré la infraestructura local, incluidos servidores Linux, accesos y permisos, cortafuegos, proxies, VPN, virtualización, balanceo de carga y copias de seguridad de datos de usuarios y servidores. También presté soporte técnico a usuarios, responsables, dirección ejecutiva y clientes."
+              ]
+            }
+          ]
+        },
+        "ecocentauros": {
+          "heading": "Ecocentauros · Analista de Sistemas",
+          "intro": "Analicé las necesidades de los clientes de Ecocentauros, desarrollé informes personalizados y creé aplicaciones para complementar el sistema principal. También participé en implantaciones para nuevos clientes, desde la configuración inicial hasta los primeros días de funcionamiento, y presté soporte presencial.",
+          "sections": [
+            {
+              "heading": "Análisis de necesidades e informes personalizados",
+              "paragraphs": [
+                "Identifiqué con los clientes qué información necesitaban consultar en sus tareas diarias. A partir de esas necesidades, desarrollé informes personalizados en Crystal Reports y exportaciones de datos a Excel."
+              ]
+            },
+            {
+              "heading": "Aplicaciones satélite y automatización",
+              "paragraphs": [
+                "Desarrollé aplicaciones auxiliares en Delphi 7 y Visual Basic para atender necesidades específicas y automatizar rutinas. Una de ellas ofrecía una interfaz para cambiar rápidamente los parámetros del registro de cada cliente, una tarea que antes requería editar directamente la base de datos.",
+                "También desarrollé una herramienta para supervisar la disponibilidad de los servicios de la SEFAZ utilizados para emitir facturas electrónicas de Brasil (NF-e y NFC-e) y una aplicación para automatizar copias de seguridad."
+              ]
+            },
+            {
+              "heading": "Implantación, formación y soporte presencial",
+              "paragraphs": [
+                "Configuré el sistema, migré los datos, formé a los usuarios y acompañé a los nuevos clientes durante sus primeros días de operación. En el soporte presencial resolví dudas y problemas que surgían durante el uso del sistema."
+              ]
+            }
+          ]
+        },
+        "rondomotos": {
+          "heading": "Concesionaria Rondomotos · Gerente del Departamento de TI",
+          "intro": "Empecé en soporte técnico de nivel 1, pasé a desarrollo a los seis meses y asumí la dirección del departamento de TI seis meses después. Como responsable del área, dirigí al equipo técnico de la red en Brasil y seguí prestando soporte y desarrollando sistemas internos.",
+          "sections": [
+            {
+              "heading": "Soporte técnico y administración de servidores",
+              "paragraphs": [
+                "Presté soporte a usuarios y mantuve los equipos y sistemas de la sede y las sucursales del estado. Administré tres servidores CentOS Linux y un Windows Server en la sede, además de un servidor Linux y un Windows Server en cada sucursal.",
+                "En Linux, mantuve los servicios de red y conectividad, como cortafuegos, proxies, DHCP, control del ancho de banda, control de acceso y virtualización. También administré servidores de bases de datos y entornos en los que se ejecutaban sistemas de terceros."
+              ]
+            },
+            {
+              "heading": "Desarrollo de sistemas internos",
+              "paragraphs": [
+                "Al pasar a desarrollo, mantuve las responsabilidades de soporte y creé sistemas internos para publicidad, marketing, seguros de venta, posventa y contabilidad."
+              ]
+            },
+            {
+              "heading": "Gestión de TI a escala nacional",
+              "paragraphs": [
+                "Como director del departamento, gestioné al equipo técnico de TI en todo Brasil. Pasé a encargarme de los servidores de cuatro sedes y más de 40 sucursales, así como de los sistemas, datos y equipos tecnológicos de una red con unos 60 puntos de venta en el país."
+              ]
+            }
+          ]
+        }
+      }
+    },
     "redirect": {
       "title": "Leonam Miiller",
       "description": "Portfólio de Leonam Miiller — redirecionamento por idioma.",
@@ -218,10 +359,9 @@
     },
     "home": {
       "title": "Leonam Miiller — Desarrollador de Software",
-      "description": "Portafolio de Leonam Miiller: experiencia, habilidades y proyectos con Delphi, Flutter, APIs REST y cloud.",
+      "description": "Portafolio de Leonam Miiller: experiencia y habilidades con Delphi, Flutter, APIs REST y cloud.",
       "about": "Sobre mí",
       "featuredSkills": "Habilidades destacadas",
-      "featuredProjects": "Proyectos destacados",
       "workTogether": "Trabajemos juntos",
       "workIntro": "Estoy abierto a nuevas oportunidades y proyectos desafiantes.",
       "contactPrefix": "Contáctame:",
@@ -238,20 +378,16 @@
       "title": "Currículum — Leonam Miiller",
       "description": "Experiencia profesional, habilidades, formación y datos personales de Leonam Miiller.",
       "heading": "Currículum",
-      "objective": "Objetivo",
+      "summaryTitle": "Resumen profesional",
+      "summary": [
+        "Soy desarrollador de software sénior con experiencia en soporte técnico, infraestructura y dirección de equipos de TI. Trabajo con Delphi, Java y Flutter para modernizar sistemas heredados, desarrollar aplicaciones web y móviles e integrar sistemas mediante API.",
+        "He automatizado la recopilación de datos y la entrega de software en la nube. En procesos que gestionaban millones de solicitudes, reduje el tiempo de ejecución de más de ocho horas a menos de cinco minutos mediante el procesamiento en paralelo. También he formado a equipos en arquitectura de software, pruebas y revisión de código con IA."
+      ],
       "skills": "Habilidades",
       "experience": "Experiencia",
       "education": "Formación",
       "personalData": "Datos personales",
       "references": "Referencias"
-    },
-    "projects": {
-      "title": "Proyectos — Leonam Miiller",
-      "description": "Proyectos destacados en GitHub de Leonam Miiller — herramientas, patches y utilidades.",
-      "heading": "Proyectos",
-      "githubPrefix": "Más proyectos en mi",
-      "githubLink": "perfil de GitHub",
-      "githubSuffix": "."
     }
   }
 }

@@ -1,11 +1,12 @@
 {
   "description": "Portfolio and resume of Leonam Miiller — Software Developer based in Cascavel-PR, Brazil.",
   "profile": {
-    "role": "Software Developer",
-    "tagline": "Scalable solutions with Delphi, Flutter, REST APIs and cloud.",
+    "role": "Senior Software Developer",
+    "tagline": "I design and modernize systems, integrate applications, and automate workflows. I started in technical support and went on to lead IT teams.",
     "summary": [
-      "I am a Software Developer with experience in Delphi, Flutter, REST APIs, databases and cloud. I work on challenging projects where I can contribute with scalable solutions and keep growing technically.",
-      "I am always up to date through online courses, video lessons, tutorials and official documentation."
+      "I started in technical support, moved into software development, and went on to lead IT teams. Even as a manager, I continued to write code and work directly with clients and users, from understanding their needs to rolling out systems and training the people who use them.",
+      "I’ve designed web and mobile applications, modernized legacy software, built APIs to connect systems, and integrated lab instruments with analysis software. Using Delphi, Java, Flutter, and other technologies, I’ve automated manual tasks and cut the time it takes to process large volumes of data.",
+      "I’ve also managed Linux infrastructure, automated software delivery in the cloud, and developed solutions to protect personal data. I share that experience by training teams in software architecture, testing, and the use of AI in development and code review."
     ]
   },
   "personal": {
@@ -18,44 +19,48 @@
       "role": "Senior Software Development Analyst",
       "location": "São Bernardo do Campo - SP, Brazil",
       "highlights": [
-        "Developed and maintained the company core system using Delphi/Pascal, OracleDB, NextJS and several frameworks.",
-        "Led technical training for the development team, increasing productivity and standardizing practices.",
-        "Led the adoption of new technologies and the implementation of project plans."
+        "I developed the core system in Delphi 10.4 with Spring4D and Oracle Database. I used D2Bridge to move every workflow in my team’s module to the web.",
+        "I designed and built the system that processed data subject requests under Brazil’s LGPD, including data anonymization, access controls, and audit trails.",
+        "I organized the new project into a monorepo with Git submodules so teams could share components while keeping independent release schedules.",
+        "I trained teams to use AI for development, code review, and documentation. After adoption, teams more than doubled the number of items delivered in sprints of the same length."
       ]
     },
     {
       "role": "Software Development Analyst",
       "location": "Cascavel - PR, Brazil",
       "highlights": [
-        "Analyzed and built integrations between different systems, improving communication and data flow across platforms.",
-        "Delivered integration solutions that optimized operational processes and reduced manual rework."
+        "I built a messaging hub in Java and Spring with APIs to read and update data in clients’ SQL and NoSQL databases.",
+        "I used Java Reflection to generate SQL statements dynamically and transformed data between systems with Groovy, JOLT, and Python.",
+        "I built dynamic forms with React and JSON Forms and wrote unit and integration tests for the messaging hub."
       ]
     },
     {
       "role": "Senior Software Development Analyst",
       "location": "Cascavel - PR, Brazil",
       "highlights": [
-        "Developed software solutions focused on improving routines, processes and management, driving operational efficiency.",
-        "Evolved existing systems, helping optimize workflows and support decision making."
+        "I moved data loading to background threads to keep the Visual FoxPro interface responsive and used Rust and FFI to integrate drivers and DLLs.",
+        "I designed and built a new system in Flutter and Dart, migrated the data from Visual FoxPro, and trained the team.",
+        "I built the point-of-sale interface for Stone terminals in C# and Xamarin, adapted the .NET Core APIs, and implemented offline data access and periodic synchronization.",
+        "I automated releases with CI/CD in Azure, from build to customer delivery, reducing the support team’s workload."
       ]
     },
     {
       "role": "Software Development Analyst",
       "location": "Cascavel - PR, Brazil",
       "highlights": [
-        "Responsible for developing and maintaining the company core system, ensuring continuous operation.",
-        "Administered Linux servers, databases and the organization data flow, ensuring stability, security and availability.",
-        "Created and improved work routines with new technologies, plus BI reports and flows that supported management.",
-        "Provided technical support to the technology environment, resolving incidents and keeping infrastructure operational."
+        "I was the sole IT professional, leading the department, managing Linux infrastructure, and modernizing the Delphi 7 laboratory system.",
+        "I used parallel processing to cut the runtime of the longest-running jobs from over eight hours to under five minutes.",
+        "I connected lab instruments to the system to eliminate manual entry of results. In automated workflows, errors fell by about 87% and technician productivity more than tripled.",
+        "I implemented laboratory calculations and reports in line with ISO standards and Brazilian regulations and built real-time reports for executives in Metabase."
       ]
     },
     {
       "role": "Systems Analyst",
       "location": "Ariquemes - RO, Brazil",
       "highlights": [
-        "Provided technical support to clients across all system modules, ensuring agile resolution of demands.",
-        "Implemented and trained new clients, making adoption easier and shortening the learning curve.",
-        "Developed and customized reports on demand, addressing each client specific needs."
+        "I gathered client requirements, designed custom reports in Crystal Reports, and created Excel exports.",
+        "I built tools in Delphi 7 and Visual Basic to change settings without direct database access, monitor Brazil’s electronic invoicing services (NF-e and NFC-e), and automate backups.",
+        "I configured the system for new clients, migrated data, trained users, and provided on-site support during the first days of operation."
       ]
     },
     {
@@ -63,9 +68,9 @@
       "company": "Rondomotos Dealership",
       "location": "Ariquemes - RO, Brazil",
       "highlights": [
-        "Managed the IT team and administered Linux servers and systems across all stores and headquarters in Brazil.",
-        "Supported users and developed supporting systems that created new work routines, increasing operational efficiency.",
-        "Guaranteed technology infrastructure stability across multiple units, contributing to business continuity."
+        "I moved from tier 1 support into software development in six months and became head of IT six months later.",
+        "I built internal systems for marketing, sales insurance, after-sales service, and accounting while continuing to support users.",
+        "I led the IT team across Brazil and managed Linux and Windows servers, systems, and data for four headquarters and over 40 branches in a network of about 60 points of sale."
       ]
     }
   ],
@@ -76,51 +81,6 @@
       "institution": "Univel University",
       "location": "Cascavel - PR, Brazil",
       "description": "Build the skills to analyze society needs and demands, create solutions that explore and apply IT and new technology resources, act with ethical principles and promote human development."
-    }
-  ],
-  "projects": [
-    {
-      "description": "Editor for Metal Gear Solid 3 / Collection HD *.sdt files.",
-      "topics": [
-        "Tools",
-        "Reverse Engineering",
-        "PS3"
-      ]
-    },
-    {
-      "description": "Single disc DVD9 patch for Onimusha: Dawn of Dreams (USA) — SLUS-211.80."
-    },
-    {
-      "description": "Editor for Metal Gear Solid 3 / Collection HD (PS3) *.ctxr textures.",
-      "topics": [
-        "Tools",
-        "Reverse Engineering",
-        "PS3"
-      ]
-    },
-    {
-      "description": "EMD model viewer for Resident Evil 1.5/2.",
-      "topics": [
-        "Tools",
-        "Reverse Engineering"
-      ]
-    },
-    {
-      "description": "A collection of tools for PlayStation 2 game engineering and modding.",
-      "topics": [
-        "PS2",
-        "Tools"
-      ]
-    },
-    {
-      "description": "DVD9 → DVD5 patch for Midnight Club 3: DUB Edition Remix, including a smaller FAT32 version for OPL."
-    },
-    {
-      "description": "Experimental Unreal Engine (XXX) package extractor/inserter.",
-      "topics": [
-        "Tools",
-        "Unreal Engine"
-      ]
     }
   ],
   "references": [
@@ -144,9 +104,6 @@
         "text": "Resume"
       },
       {
-        "text": "Projects"
-      },
-      {
         "text": "Contact"
       }
     ],
@@ -156,14 +113,12 @@
     },
     "hero": {
       "ctaResume": "View resume",
-      "ctaProjects": "View projects",
       "ctaContact": "Get in touch"
     },
     "labels": {
       "skills": "Skills",
       "experience": "Experience",
       "education": "Education",
-      "projects": "Projects",
       "references": "References",
       "personalData": "Personal details",
       "objective": "Objective",
@@ -175,9 +130,7 @@
       "nationality": "Nationality",
       "birthDate": "Date of birth",
       "maritalStatus": "Marital status",
-      "stars": "stars",
       "viewAll": "View all",
-      "viewProject": "View project",
       "openLanguage": "Enter"
     },
     "categories": {
@@ -203,6 +156,14 @@
     }
   },
   "pages": {
+    "experience": {
+      "title": "Professional Experience in Detail",
+      "description": "Projects, responsibilities, and results from across my career.",
+      "heading": "Professional Experience in Detail",
+      "companyIndex": "Companies",
+      "backToCurriculum": "Back to the experience section",
+      "linkLabel": "View details"
+    },
     "redirect": {
       "title": "Leonam Miiller",
       "description": "Portfólio de Leonam Miiller — redirecionamento por idioma.",
@@ -212,10 +173,9 @@
     },
     "home": {
       "title": "Leonam Miiller — Software Developer",
-      "description": "Leonam Miiller's portfolio: experience, skills and projects with Delphi, Flutter, REST APIs and cloud.",
+      "description": "Leonam Miiller's portfolio: experience and skills with Delphi, Flutter, REST APIs and cloud.",
       "about": "About me",
       "featuredSkills": "Featured skills",
-      "featuredProjects": "Featured projects",
       "workTogether": "Let's work together",
       "workIntro": "I'm open to new opportunities and challenging projects.",
       "contactPrefix": "Get in touch:",
@@ -232,20 +192,11 @@
       "title": "Resume — Leonam Miiller",
       "description": "Professional experience, skills, education and personal details of Leonam Miiller.",
       "heading": "Resume",
-      "objective": "Objective",
       "skills": "Skills",
       "experience": "Experience",
       "education": "Education",
       "personalData": "Personal details",
       "references": "References"
-    },
-    "projects": {
-      "title": "Projects — Leonam Miiller",
-      "description": "Featured GitHub projects by Leonam Miiller — tools, patches and utilities.",
-      "heading": "Projects",
-      "githubPrefix": "More projects on my",
-      "githubLink": "GitHub profile",
-      "githubSuffix": "."
     }
   }
 }

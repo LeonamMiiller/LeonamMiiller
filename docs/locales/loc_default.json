@@ -23,11 +23,11 @@
     "delphi": "Delphi",
     "postgresql": "PostgreSQL",
     "flutter": "Flutter",
-    "dart": "Dart",
+    "dart": "Dart/Flutter",
     "rest-api": "REST API",
     "mysql": "MySQL",
     "java": "Java",
-    "angular": "Angular",
+    "angularjs": "Angular",
     "linux": "Linux",
     "windows": "Windows",
     "docker": "Docker",
@@ -40,36 +40,51 @@
     "graphql": "GraphQL",
     "nextjs" : "NextJS",
     "nodejs" : "NodeJS",
+    "vuejs" : "Vue",
+    "reactjs" : "React",
     "claude-ai": "Claude AI",
     "codex-ai" : "ChatGPT",
-    "gemini-ai" : "Gemini AI"
+    "gemini-ai" : "Gemini AI",
+    "web": "Web",
+    "mobile": "Mobile"
   },
   "experience": [
     {
-      "company": "NSTECH",
+      "id": "nstech",
+      "company": "NSTECH S.A",
+      "sidebarLabel": "NSTECH",
       "period": "08/2024 – 02/2026"
     },
     {
+      "id": "maker",
       "company": "Maker Soluções Tecnológicas",
+      "sidebarLabel": "Maker",
       "period": "09/2023 – 08/2024",
       "highlights": []
     },
     {
-      "company": "Linx",
+      "id": "linx",
+      "company": "Linx Sistemas e Consultoria Ltda",
+      "sidebarLabel": "Linx",
       "period": "10/2020 – 04/2022",
       "highlights": []
     },
     {
+      "id": "a3q",
       "company": "A3Q Laboratórios",
+      "sidebarLabel": "A3Q",
       "period": "05/2017 – 09/2020",
       "highlights": []
     },
     {
+      "id": "ecocentauros",
       "company": "Ecocentauros",
       "period": "08/2015 – 06/2016",
       "highlights": []
     },
     {
+      "id": "rondomotos",
+      "sidebarLabel": "Rondomotos",
       "role": "",
       "company": "",
       "location": "",
@@ -84,70 +99,6 @@
       "institution": "",
       "location": "",
       "description": ""
-    }
-  ],
-  "projects": [
-    {
-      "name": "LiquidGear",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/LiquidGear",
-      "language": "Visual Basic",
-      "stars": 13,
-      "topics": []
-    },
-    {
-      "name": "Onimusha-Dawn-of-Dreams-Patch-to-DVD9",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/Onimusha-Dawn-of-Dreams-Patch-to-DVD9",
-      "language": "Batchfile",
-      "stars": 12,
-      "topics": [
-        "PS2",
-        "Patch"
-      ]
-    },
-    {
-      "name": "MilkGear",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/MilkGear",
-      "language": "Visual Basic",
-      "stars": 7,
-      "topics": []
-    },
-    {
-      "name": "rE2MD",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/rE2MD",
-      "language": "C#",
-      "stars": 4,
-      "topics": []
-    },
-    {
-      "name": "PS2Tools",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/PS2Tools",
-      "language": "Batchfile",
-      "stars": 4,
-      "topics": []
-    },
-    {
-      "name": "Midnight-Club-3-Dub-Remix-DVD9-to-DVD5-patch",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/Midnight-Club-3-Dub-Remix-DVD9-to-DVD5-patch",
-      "language": "Batchfile",
-      "stars": 3,
-      "topics": [
-        "PS2",
-        "Patch"
-      ]
-    },
-    {
-      "name": "uXXX",
-      "description": "",
-      "url": "https://github.com/LeonamMiiller/uXXX",
-      "language": "Visual Basic",
-      "stars": 3,
-      "topics": []
     }
   ],
   "references": [
@@ -194,10 +145,6 @@
       },
       {
         "text": "",
-        "link": "/projects"
-      },
-      {
-        "text": "",
         "link": "/contact"
       }
     ],
@@ -207,14 +154,12 @@
     },
     "hero": {
       "ctaResume": "",
-      "ctaProjects": "",
       "ctaContact": ""
     },
     "labels": {
       "skills": "",
       "experience": "",
       "education": "",
-      "projects": "",
       "references": "",
       "personalData": "",
       "objective": "",
@@ -226,9 +171,7 @@
       "nationality": "",
       "birthDate": "",
       "maritalStatus": "",
-      "stars": "",
       "viewAll": "",
-      "viewProject": "",
       "openLanguage": ""
     },
     "categories": {
@@ -240,7 +183,8 @@
       "database": "",
       "cloud": "Cloud & DevOps",
       "tool": "",
-      "ai-agent": ""
+      "ai-agent": "",
+      "platform": "Platform"
     },
     "footer": {
       "message": "",
@@ -257,6 +201,194 @@
     }
   },
   "pages": {
+    "experience": {
+      "title": "Professional Experience in Detail",
+      "description": "Projects, responsibilities, and results from across my career.",
+      "heading": "Professional Experience in Detail",
+      "companyIndex": "Companies",
+      "backToCurriculum": "Back to the experience section",
+      "linkLabel": "View details",
+      "companies": {
+        "nstech": {
+          "heading": "NSTECH S.A · Senior Software Development Analyst",
+          "intro": "I developed and maintained NSTECH's core system using Delphi 10.4, Spring4D, and Oracle Database. I designed and implemented the LGPD solution and led the migration of my team's module to the browser. I also contributed to a new project using Vite, Next.js, REST APIs, GraphQL, and Oracle Database, where I organized the work of several teams in a monorepo.",
+          "sections": [
+            {
+              "heading": "LGPD implementation",
+              "paragraphs": [
+                "I was solely responsible for the technical design, architecture, and development of the solution for Brazil's General Data Protection Law (LGPD) in the core system. The solution received requests from the data subject service workflow built by another team and processed them according to the requirements of each operation. I implemented data anonymization, access control, audit trails, and data subject request processing.",
+                "The solution went into production and helped address an issue that had already led customers to face compensation claims in court."
+              ]
+            },
+            {
+              "heading": "Migrating Delphi desktop workflows to the web",
+              "paragraphs": [
+                "I moved every workflow in my team's module to the browser using Delphi and D2Bridge. The main technical challenge was adapting many components to render in HTML and CSS, allowing users to perform in the browser the tasks they previously handled in the desktop application.",
+                "I also fixed issues in internal components, used class helpers in Delphi, and used RTTI to create instances dynamically."
+              ]
+            },
+            {
+              "heading": "Repository organization and component reuse",
+              "paragraphs": [
+                "I took charge of organizing the new project's repository, which received contributions from several teams at the same time. I introduced a Git submodule-based monorepo that all teams adopted. This allowed the main repository to stay private while selected modules were made public, and let teams retain their own access permissions, stacks, and release cycles.",
+                "Shared components could be reused across projects from their own repositories. The monorepo pinned the exact commit of each submodule so teams could reproduce the same combination of versions. Teams could initialize just the modules they needed or bring the code together in one directory tree for integrated builds and analysis in editors and AI tools."
+              ]
+            },
+            {
+              "heading": "Software engineering, training, and AI adoption",
+              "paragraphs": [
+                "Across both the main Delphi system and the new project, I applied layered architecture, SOLID, Clean Code, Clean Architecture, dependency injection, unit and integration testing, and ORM. I implemented asynchronous processing with thread pools or an event loop, depending on language support.",
+                "I supported QA, Product Owners, and management on both projects and trained several teams, adapting the material for technical staff and managers. Technical sessions also covered Spring4D, databases, Delphi class helpers, and maintaining technical documentation and the wiki.",
+                "I introduced AI into development, code review, and documentation in the codebase and wiki, following the company's evaluation criteria. Teams adopted several practices covered in training, particularly the use of AI. After the workflow was adopted, delivery volume more than doubled in sprints of the same length."
+              ]
+            }
+          ]
+        },
+        "maker": {
+          "heading": "Maker Soluções Tecnológicas · Software Development Analyst",
+          "intro": "I worked on the core development team at Maker Soluções Tecnológicas, building a Java messaging hub for system integration. I created APIs to query and update customer databases, implemented transformations between data formats, and built dynamic React interfaces.",
+          "sections": [
+            {
+              "heading": "Integration APIs and data transformation",
+              "paragraphs": [
+                "I developed bidirectional integrations. For GET requests, the hub queried the customer database through SQL or ORM, processed the records using Java Reflection, and returned the results through the API.",
+                "For POST, PUT, PATCH, and DELETE, the hub received the request, applied the necessary transformations using Java, Groovy scripts, JOLT, or Python, and executed the operation against the target database. For relational databases, I used Java Reflection to build SQL operations dynamically. API access was controlled through tokens, keys, and permissions."
+              ]
+            },
+            {
+              "heading": "Architecture and database support",
+              "paragraphs": [
+                "I developed with Spring, Hibernate, and JDBC and managed database migrations with Flyway. Integrations supported relational and NoSQL environments, including MySQL, MariaDB, PostgreSQL, Oracle Database, and MongoDB. I also used Redis, Elasticsearch, and Grafana.",
+                "I applied layered architecture, SOLID, Clean Code, Clean Architecture, dependency injection, and ORM. I implemented asynchronous processing with thread pools or an event loop, depending on language support, and wrote unit and integration tests to verify the hub's behavior."
+              ]
+            },
+            {
+              "heading": "Dynamic interfaces and documentation",
+              "paragraphs": [
+                "I built React interfaces with JSON Forms, using data and UI definitions to generate forms and components dynamically. I also adopted new ways to organize and maintain technical documentation in the project wiki."
+              ]
+            }
+          ]
+        },
+        "linx": {
+          "heading": "Linx Sistemas e Consultoria Ltda · Senior Software Development Analyst",
+          "intro": "I developed and maintained Linx Sistemas e Consultoria Ltda's legacy Visual FoxPro system, where I implemented multithreaded processing and interoperability with Rust. I then conceived and built a new Flutter and Dart system. I also owned the frontend of a point-of-sale app for Stone terminals, extended APIs shared with an Angular application, and automated release delivery on Azure.",
+          "sections": [
+            {
+              "heading": "Multithreaded processing and Rust integration",
+              "paragraphs": [
+                "I implemented multithreaded processing for screens and reports that loaded large batches of data. Loading ran on a separate thread, freeing the main thread to keep the interface responsive.",
+                "I used Rust with a Foreign Function Interface (FFI) to connect Visual FoxPro to drivers and DLLs that required an interoperability layer. I also trained the team in SOLID, Clean Code, and Clean Architecture."
+              ]
+            },
+            {
+              "heading": "Building the Flutter and Dart system",
+              "paragraphs": [
+                "I conceived and built the new system with Flutter and Dart. I applied layered architecture, SOLID, Clean Code, Clean Architecture, dependency injection, and ORM. I implemented asynchronous processing with an event loop, access control, BI reports, and custom widgets.",
+                "I also migrated data from the legacy Visual FoxPro system and trained the team in Dart and Flutter development."
+              ]
+            },
+            {
+              "heading": "Point of sale on Stone terminals and API development",
+              "paragraphs": [
+                "I was responsible for the C# and Xamarin frontend of a point-of-sale app that ran directly on Stone smart payment terminals. I built and adapted APIs in the C# and .NET Core backend to support the app's workflows.",
+                "I implemented safeguards to protect information and keep it available offline. I arranged periodic data synchronization to limit the load on the terminal while card payments were being synchronized.",
+                "I also maintained the shared backend, developed new features, and implemented workflows in an Angular frontend that consumed the same APIs."
+              ]
+            },
+            {
+              "heading": "CI/CD, servers, and scalability",
+              "paragraphs": [
+                "I implemented CI/CD pipelines on Azure and automated the process from build through customer delivery. Releases became faster and more reliable, reducing the workload for support and the time management spent coordinating deliveries.",
+                "I administered access and permissions on Linux servers and used Docker and Kubernetes to manage the scalability of containerized processes."
+              ]
+            }
+          ]
+        },
+        "a3q": {
+          "heading": "A3Q Laboratórios · IT Director and Software Development Analyst",
+          "intro": "I was the sole IT professional at A3Q Laboratórios. I led IT while handling development, software architecture, data analysis, information security, infrastructure, and support. I modernized the Delphi 7 laboratory system, automated the collection of instrument results, and developed BI reports to support leadership decisions.",
+          "sections": [
+            {
+              "heading": "System modernization and performance",
+              "paragraphs": [
+                "I took over maintenance of the legacy Delphi 7 system, fixed existing issues, and refactored much of the code to separate responsibilities and improve maintainability. I applied layered architecture, SOLID, Clean Code, Clean Architecture, dependency injection, and ORM.",
+                "I implemented asynchronous multithreaded processing for routines that handled millions of requests on the main thread. The longest-running cases dropped from over eight hours to under five minutes. Finance was among the biggest beneficiaries, and the physicochemical and microbiology laboratories also saved time processing data."
+              ]
+            },
+            {
+              "heading": "Instrument integration and laboratory automation",
+              "paragraphs": [
+                "I integrated physicochemical and microbiology instruments through serial ports, DLL drivers, or text and CSV imports, depending on each instrument's interface. I automated results entry that technicians had previously performed by hand and trained them on the integrations and new data entry workflows.",
+                "Errors in the automated processes fell by approximately 87%, based on adjustment and edit logs and report version histories. Technician productivity more than tripled, based on usage time recorded in the data entry system."
+              ]
+            },
+            {
+              "heading": "Laboratory calculations, test reports, and BI",
+              "paragraphs": [
+                "I implemented laboratory calculations and developed test reports according to ISO standards and Brazilian legal requirements applicable to each analysis. I built dynamic reports in Metabase so the CEO and directors could track data in real time. Access to current data reduced lookup time and helped management make decisions faster."
+              ]
+            },
+            {
+              "heading": "Infrastructure, security, and support",
+              "paragraphs": [
+                "I administered the company's on-premises infrastructure, including Linux servers, access and permissions, firewalls, proxies, VPNs, virtualization, load balancing, and backups of user and server data. I also provided technical support to users, managers, executives, and customers."
+              ]
+            }
+          ]
+        },
+        "ecocentauros": {
+          "heading": "Ecocentauros · Systems Analyst",
+          "intro": "I analyzed customer needs at Ecocentauros, developed custom reports, and built applications to extend the core system. I also helped deploy the system for new customers, from initial configuration through the first days of operation, and provided on-site technical support.",
+          "sections": [
+            {
+              "heading": "Requirements analysis and custom reporting",
+              "paragraphs": [
+                "I worked with customers to identify what information they needed for their daily work. Based on those requirements, I developed custom Crystal Reports reports and created exports to Excel."
+              ]
+            },
+            {
+              "heading": "Satellite applications and automation",
+              "paragraphs": [
+                "I developed supporting applications in Delphi 7 and Visual Basic to meet customer-specific needs and automate recurring tasks. One application provided a quick interface for changing each customer's record settings, a task that previously required direct database changes.",
+                "I also built a tool to monitor the availability of SEFAZ services used to issue Brazilian electronic invoices (NF-e and NFC-e) and an application to automate backups."
+              ]
+            },
+            {
+              "heading": "Deployment, training, and on-site support",
+              "paragraphs": [
+                "I configured the system, migrated data, trained users, and supported new customers during their first days of operation. In on-site support, I answered questions and resolved issues customers encountered while using the system."
+              ]
+            }
+          ]
+        },
+        "rondomotos": {
+          "heading": "Rondomotos Dealership · IT Department Manager",
+          "intro": "I started in level 1 technical support, moved into a developer role after six months, and took charge of the IT department six months later. As manager, I led the chain's technical team in Brazil and continued to provide support and develop internal systems.",
+          "sections": [
+            {
+              "heading": "Technical support and server administration",
+              "paragraphs": [
+                "I supported users and maintained equipment and systems at headquarters and branches across the state. I administered three CentOS Linux servers and one Windows Server at headquarters, plus one Linux server and one Windows Server at each branch.",
+                "On Linux, I maintained network and connectivity services, including firewalls, proxies, DHCP, bandwidth management, access control, and virtualization. I also administered database servers and environments hosting third-party systems."
+              ]
+            },
+            {
+              "heading": "Internal systems development",
+              "paragraphs": [
+                "After becoming a developer, I continued to provide support and created internal systems for advertising, marketing, sales insurance, after-sales service, and accounting."
+              ]
+            },
+            {
+              "heading": "Nationwide IT management",
+              "paragraphs": [
+                "As head of the department, I managed the technical IT team across Brazil. I took responsibility for the servers at four headquarters and more than 40 branches, as well as the systems, data, and IT equipment of a network with approximately 60 points of sale nationwide."
+              ]
+            }
+          ]
+        }
+      }
+    },
     "redirect": {
       "title": "Leonam Miiller",
       "description": "Portfólio de Leonam Miiller — redirecionamento por idioma.",
@@ -266,10 +398,9 @@
     },
     "home": {
       "title": "Leonam Miiller — Software Developer",
-      "description": "Leonam Miiller's portfolio: experience, skills and projects with Delphi, Flutter, REST APIs and cloud.",
+      "description": "Leonam Miiller's portfolio: experience and skills with Delphi, Flutter, REST APIs and cloud.",
       "about": "About me",
       "featuredSkills": "Featured skills",
-      "featuredProjects": "Featured projects",
       "workTogether": "Let's work together",
       "workIntro": "I'm open to new opportunities and challenging projects.",
       "contactPrefix": "Get in touch:",
@@ -286,20 +417,16 @@
       "title": "Resume — Leonam Miiller",
       "description": "Professional experience, skills, education and personal details of Leonam Miiller.",
       "heading": "Resume",
-      "objective": "Objective",
+      "summaryTitle": "Professional summary",
+      "summary": [
+        "I’m a senior software developer with a background in technical support, infrastructure, and IT leadership. I design web and mobile applications, modernize legacy systems, and build integration APIs using Delphi, Java, and Flutter.",
+        "I’ve automated data collection and software delivery in the cloud. For jobs handling millions of requests, I used parallel processing to cut runtime from over eight hours to under five minutes. I’ve also trained teams in software architecture, testing, and AI-assisted code review."
+      ],
       "skills": "Skills",
       "experience": "Experience",
       "education": "Education",
       "personalData": "Personal details",
       "references": "References"
-    },
-    "projects": {
-      "title": "Projects — Leonam Miiller",
-      "description": "Featured GitHub projects by Leonam Miiller — tools, patches and utilities.",
-      "heading": "Projects",
-      "githubPrefix": "More projects on my",
-      "githubLink": "GitHub profile",
-      "githubSuffix": "."
     }
   }
 }

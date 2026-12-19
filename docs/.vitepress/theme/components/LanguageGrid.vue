@@ -5,7 +5,7 @@ import { localeEntries, localePath } from '../../../content/registry'
 
 /**
  * Grid de seleção de idioma da página raiz: um card clicável por rota
- * (`/br`, `/en`, `/es`), com o mesmo visual de `ProjectGrid`.
+ * (`/br`, `/en`, `/es`).
  *
  * A lista é derivada de `localeEntries`, não de um catálogo local: ao
  * registrar um novo idioma no registry ele ganha um card sozinho

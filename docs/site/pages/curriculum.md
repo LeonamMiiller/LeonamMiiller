@@ -1,8 +1,8 @@
 # {{ $params.localization.pages.curriculum.heading }} {#curriculum}
 
-## {{ $params.localization.pages.curriculum.objective }} {#objective}
+## {{ $params.localization.pages.curriculum.summaryTitle }} {#objective}
 
-<ProfileSummary :lang="$params.lang" />
+<ProfileSummary :paragraphs="$params.localization.pages.curriculum.summary" />
 
 ## {{ $params.localization.pages.curriculum.skills }} {#skills}
 

@@ -3,7 +3,6 @@ import { localeEntries } from '../content/registry'
 import { createLocales } from './locales'
 import { defaultLocalization, localizedRoutes } from './i18n'
 import type { LocaleParams } from './i18n'
-import { getPageTemplates } from './routes/[lang]-[page].paths'
 
 /**
  * Fábrica da configuração do VitePress (ponto de composição do site).
@@ -23,7 +22,7 @@ export function createSiteConfig(): UserConfig {
     description: defaultContent.description,
     lastUpdated: true,
     cleanUrls: true,
-    srcExclude: getPageTemplates().map((template) => `site/pages/${template}`),
+    srcExclude: ['site/pages/**/*.md'],
     markdown: {
       config(md) {
         // O plugin de âncoras gera o rótulo antes de o Vue avaliar o título.
@@ -55,11 +54,16 @@ export function createSiteConfig(): UserConfig {
         return { title, description }
       }
 
-      const params = pageData.params as (LocaleParams & { page: string }) | undefined
+      const params = pageData.params as (LocaleParams & { page: string; companyId?: string }) | undefined
       if (!params) return
 
       const key = params.page === 'index' ? 'home' : params.page
       const pages = params.localization.pages
+      if (params.companyId) {
+        const companies = pages.experience.companies
+        const company = companies[params.companyId as keyof typeof companies]
+        if (company) return { title: company.heading, description: company.intro }
+      }
       const texts = Object.hasOwn(pages, key) ? pages[key as keyof typeof pages] : undefined
       if (texts) return { title: texts.title, description: texts.description }
     },

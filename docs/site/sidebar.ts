@@ -1,6 +1,8 @@
 import type { DefaultTheme } from 'vitepress'
 import type { LocaleEntry } from '../content/types'
-import { createNav } from './nav'
+import { createPageLinks } from './nav'
+import { localePath } from '../content/registry'
+import { companyPages } from './experiences'
 
 /**
  * Monta a sidebar de um idioma: navegação principal + atalhos sociais.
@@ -12,7 +14,18 @@ export function createSidebar(entry: LocaleEntry): DefaultTheme.SidebarItem[] {
   return [
     {
       text: content.ui.sidebar.main,
-      items: createNav(entry)
+      items: createPageLinks(entry).map((item) => {
+        if (item.link !== localePath(entry.routeBase, '/curriculum')) return item
+
+        return {
+          ...item,
+          collapsed: false,
+          items: companyPages(content.experience).map(({ company, page }) => ({
+            text: company,
+            link: localePath(entry.routeBase, `/${page}`)
+          }))
+        }
+      })
     },
     {
       text: content.ui.sidebar.connect,

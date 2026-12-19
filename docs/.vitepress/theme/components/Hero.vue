@@ -31,9 +31,6 @@ const { content, linkTo } = usePortfolio(() => props.lang)
         <a class="vp-button brand" :href="linkTo('/curriculum')">
           {{ content.ui.hero.ctaResume }}
         </a>
-        <a class="vp-button alt" :href="linkTo('/projects')">
-          {{ content.ui.hero.ctaProjects }}
-        </a>
         <a class="vp-button alt" :href="linkTo('/contact')">
           {{ content.ui.hero.ctaContact }}
         </a>
