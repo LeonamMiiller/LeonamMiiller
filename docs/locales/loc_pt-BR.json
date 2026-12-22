@@ -108,6 +108,9 @@
         "text": "Currículo"
       },
       {
+        "text": "Certificações"
+      },
+      {
         "text": "Contato"
       }
     ],
@@ -161,6 +164,44 @@
     }
   },
   "pages": {
+    "certifications": {
+      "title": "Certificações — Leonam Miiller",
+      "heading": "Certificações",
+      "description": "Cursos e eventos de segurança cibernética da GoHacking dos quais Leonam Miiller participou.",
+      "intro": "Cada certificado está disponível em PDF, com um link para verificar a autenticidade no site da instituição.",
+      "download": "Baixar PDF",
+      "verify": "Verificar autenticidade",
+      "course": "Conclusão de curso",
+      "event": "Participação em evento",
+      "items": [
+        {
+          "period": "21 e 22 de dezembro de 2026",
+          "description": "Comparei métodos de autenticação multifator por SMS, aplicativos e tokens físicos. Estudei alternativas resistentes a phishing, como FIDO, passkeys e chaves YubiKey.",
+          "topic": ""
+        },
+        {
+          "period": "20 de dezembro de 2026",
+          "description": "Estudei os fundamentos de segurança da informação, gestão de riscos e privacidade. O curso abordou segurança de redes e sistemas operacionais, resposta a incidentes e perícia digital.",
+          "topic": ""
+        },
+        {
+          "period": "6 de março a 20 de dezembro de 2026",
+          "description": "Estudei gerenciamento de memória, Assembly x86 e a estrutura de binários no Linux e no Windows. Os laboratórios abordaram depuração, estouros de buffer e mecanismos de proteção da memória.",
+          "topic": ""
+        },
+        {
+          "period": "2, 4, 9 e 11 de março de 2026",
+          "description": "Estudei a segurança de APIs REST e GraphQL, requisições HTTP, autenticação com JWT e os riscos do OWASP API Security Top 10. Usei Postman e Burp Suite nas atividades práticas.",
+          "topic": ""
+        },
+        {
+          "period": "26 de fevereiro de 2026",
+          "description": "Participei de uma sessão ao vivo sobre perícia digital em Linux, com foco na aquisição de evidências e na preservação da cadeia de custódia.",
+          "topic": "Perícia em Linux na prática: aquisição e cadeia de custódia",
+          "shortName": "Perícia em Linux"
+        }
+      ]
+    },
     "experience": {
       "title": "Experiências profissionais detalhadas",
       "description": "Projetos, responsabilidades e resultados ao longo da minha trajetória profissional.",

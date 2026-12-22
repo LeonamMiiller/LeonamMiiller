@@ -10,6 +10,7 @@ import CurriculumLink from './components/CurriculumLink.vue'
 import ExperienceHeading from './components/ExperienceHeading.vue'
 import ExperienceTimeline from './components/ExperienceTimeline.vue'
 import EducationList from './components/EducationList.vue'
+import CertificationList from './components/CertificationList.vue'
 import PersonalData from './components/PersonalData.vue'
 import ReferenceList from './components/ReferenceList.vue'
 import ContactCards from './components/ContactCards.vue'
@@ -32,6 +33,7 @@ export default {
     app.component('ExperienceHeading', ExperienceHeading)
     app.component('ExperienceTimeline', ExperienceTimeline)
     app.component('EducationList', EducationList)
+    app.component('CertificationList', CertificationList)
     app.component('PersonalData', PersonalData)
     app.component('ReferenceList', ReferenceList)
     app.component('ContactCards', ContactCards)

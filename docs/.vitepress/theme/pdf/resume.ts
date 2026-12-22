@@ -111,21 +111,32 @@ export async function downloadResume({ localization, lang, localeCode }: LocaleP
   }
 
   function secondSidebar() {
-    section(labels.competencies, 52)
+    section(labels.competencies, 42)
     labels.strengths.forEach((item, i) => {
-      doc.setFillColor(mint).circle(24, 76 + i * 24, 1.8, 'F')
-      text(34, 79 + i * 24, item, 10, white, false, 140)
+      doc.setFillColor(mint).circle(24, 61 + i * 18, 1.8, 'F')
+      text(34, 64 + i * 18, item, 10, white, false, 140)
     })
-    section(labels.tools, 256)
+    section(labels.tools, 195)
     Object.entries(labels.toolGroups).forEach(([id, tools], i) => {
-      text(21, 283 + i * 64, ui.categories[id], 10.5, mint, true, 152)
-      paragraph(21, 299 + i * 64, tools, 152, 10, white)
+      text(21, 215 + i * 53, ui.categories[id], 10.5, mint, true, 152)
+      paragraph(21, 230 + i * 53, tools, 152, 10, white)
     })
-    section(ui.categories.spoken, 506)
-    paragraph(21, 530, labels.languages.map(id => skills[id]).join(', '), 152, 10, white)
-    section(pages.curriculum.references, 594)
+    const certificates = pages.certifications
+    section(certificates.heading, 397)
+    const hours = certificates.items.reduce((sum, item) => sum + item.hours, 0)
+    text(21, 418, certificates.issuer + ' • ' + hours + ' h', 10.5, white, true, 152, base + 'certifications')
+    certificates.items.forEach((item, i) => {
+      const y = 440 + i * 19
+      const title = item.event ? item.name + ' · ' + item.shortName : item.shortName
+      text(21, y, title, 9.6, mint, true, 127, base + 'certifications#' + item.id)
+      text(153, y, item.hours + ' h', 9, white, false, 22)
+    })
+
+    section(ui.categories.spoken, 558)
+    paragraph(21, 578, labels.languages.map(id => skills[id]).join(', '), 152, 10, white)
+    section(pages.curriculum.references, 627)
     references.forEach(({ name, role, github, linkedin }, i) => {
-      const y = 622 + 74 * i
+      const y = 648 + 65 * i
       text(21, y, name, 10.6, white, true, 152)
       text(21, y + 16, role, 9.5, white, false, 152)
       if (linkedin) text(21, y + 36, 'LinkedIn', 9.5, mint, true, 65, linkedin)

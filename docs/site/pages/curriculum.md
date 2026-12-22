@@ -16,6 +16,8 @@
 
 <EducationList :lang="$params.lang" />
 
+[{{ $params.localization.pages.certifications.heading }} · {{ $params.localization.pages.certifications.issuer }}](./certifications)
+
 ## {{ $params.localization.pages.curriculum.personalData }} {#personal-data}
 
 <PersonalData :lang="$params.lang" />

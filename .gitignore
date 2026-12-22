@@ -1,3 +1,6 @@
 node_modules
 docs/.vitepress/cache
 docs/.vitepress/dist
+
+# Downloads de certificados ainda em andamento
+docs/assets/certifications/*.crdownload*

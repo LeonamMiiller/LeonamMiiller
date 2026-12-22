@@ -146,6 +146,10 @@
       },
       {
         "text": "",
+        "link": "/certifications"
+      },
+      {
+        "text": "",
         "link": "/contact"
       }
     ],
@@ -202,6 +206,80 @@
     }
   },
   "pages": {
+    "certifications": {
+      "title": "Certifications — Leonam Miiller",
+      "heading": "Certifications",
+      "description": "GoHacking cybersecurity courses and events attended by Leonam Miiller.",
+      "intro": "Each entry includes the original certificate in Portuguese and a link to verify it with the issuer.",
+      "download": "Download PDF",
+      "verify": "Verify certificate",
+      "course": "Course completion",
+      "event": "Event participation",
+      "issuer": "GoHacking",
+      "website": "https://gohacking.com.br/",
+      "items": [
+        {
+          "id": "mfa",
+          "name": "GoHacking MFA Evolution",
+          "shortName": "MFA Evolution",
+          "hours": 6,
+          "file": "MFA_Evolution.pdf",
+          "code": "jE7TwmL92hFmzM5SC8NB",
+          "event": false,
+          "period": "December 21–22, 2026",
+          "description": "The course compared SMS, authenticator apps and hardware tokens. It covered phishing-resistant authentication with FIDO, passkeys and YubiKey devices.",
+          "topic": ""
+        },
+        {
+          "id": "ghse",
+          "name": "GoHacking Security Essentials (GHSE)",
+          "shortName": "Security Essentials (GHSE)",
+          "hours": 40,
+          "file": "Security_Essentials_GHSE.pdf",
+          "code": "XGXmbaKjQddf89C3NnGI",
+          "event": false,
+          "period": "December 20, 2026",
+          "description": "The course covered information security principles, risk management and privacy. Topics included network and operating system security, incident response and digital forensics.",
+          "topic": ""
+        },
+        {
+          "id": "memory-corruption",
+          "name": "Ethical Hacking Memory Corruption",
+          "shortName": "Ethical Hacking Memory Corruption",
+          "hours": 40,
+          "file": "Ethical_Hacking_Memroy_Corruption.pdf",
+          "code": "zyCHiAGKn36RNNEJctc5",
+          "event": false,
+          "period": "March 6 – December 20, 2026",
+          "description": "The course explored memory management, x86 assembly and binary formats on Linux and Windows. Labs covered debugging, buffer overflows and memory protections.",
+          "topic": ""
+        },
+        {
+          "id": "web-api",
+          "name": "Ethical Hacking Web API",
+          "shortName": "Ethical Hacking Web API",
+          "hours": 16,
+          "file": "Ethical_Hacking_Web_API.pdf",
+          "code": "pfh90NTFORA1JdIagh4t",
+          "event": false,
+          "period": "March 2, 4, 9 and 11, 2026",
+          "description": "The course covered REST and GraphQL API security, HTTP requests, JWT authentication and the OWASP API Security Top 10. Practical sessions used Postman and Burp Suite.",
+          "topic": ""
+        },
+        {
+          "id": "linux",
+          "name": "GoHacking Live",
+          "shortName": "Linux forensics",
+          "hours": 2,
+          "file": "goHacking_cadeia_de_custoria.pdf",
+          "code": "pNRZsyAjYjVO7Qqtx0AT",
+          "event": true,
+          "period": "February 26, 2026",
+          "description": "I attended a live session on digital forensics in Linux, focusing on evidence acquisition and the chain of custody.",
+          "topic": "Practical Linux forensics: acquisition and chain of custody"
+        }
+      ]
+    },
     "experience": {
       "title": "Professional Experience in Detail",
       "description": "Projects, responsibilities, and results from across my career.",

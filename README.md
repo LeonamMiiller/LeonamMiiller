@@ -100,6 +100,18 @@
   construir soluções que explorem e apliquem os recursos de informática e de novas tecnologias,    
   atuar com princípios éticos e promover o desenvolvimento humano.
 
+---
+
+### CERTIFICAÇÕES
+
+**[GoHacking][certificacoes]** · 104 h
+
+* [MFA Evolution][cert-mfa] · 6 h
+* [Security Essentials (GHSE)][cert-ghse] · 40 h
+* [Ethical Hacking Memory Corruption][cert-memory] · 40 h
+* [Ethical Hacking Web API][cert-api] · 16 h
+* [GoHacking Live — Perícia em Linux][cert-linux] · 2 h (participação)
+
 </td>   
   <td width="70%" valign="top">  
 <!-- -------------------------------------------------------- EXPERIÊNCIAS -------------------------------------------------------- -->  
@@ -179,6 +191,12 @@
 [en]: https://leonammiiller.github.io/LeonamMiiller/en/curriculum
 [es]: https://leonammiiller.github.io/LeonamMiiller/es/curriculum
 [habilidades]: https://leonammiiller.github.io/LeonamMiiller/curriculum#skills
+[certificacoes]: https://leonammiiller.github.io/LeonamMiiller/certifications
+[cert-mfa]: https://leonammiiller.github.io/LeonamMiiller/certifications#mfa
+[cert-ghse]: https://leonammiiller.github.io/LeonamMiiller/certifications#ghse
+[cert-memory]: https://leonammiiller.github.io/LeonamMiiller/certifications#memory-corruption
+[cert-api]: https://leonammiiller.github.io/LeonamMiiller/certifications#web-api
+[cert-linux]: https://leonammiiller.github.io/LeonamMiiller/certifications#linux
 [nstech]: https://leonammiiller.github.io/LeonamMiiller/experiences/nstech
 [maker]: https://leonammiiller.github.io/LeonamMiiller/experiences/maker
 [linx]: https://leonammiiller.github.io/LeonamMiiller/experiences/linx

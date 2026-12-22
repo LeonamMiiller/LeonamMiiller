@@ -108,6 +108,9 @@
         "text": "Currículum"
       },
       {
+        "text": "Certificaciones"
+      },
+      {
         "text": "Contacto"
       }
     ],
@@ -161,6 +164,44 @@
     }
   },
   "pages": {
+    "certifications": {
+      "title": "Certificaciones — Leonam Miiller",
+      "heading": "Certificaciones",
+      "description": "Cursos y eventos de ciberseguridad de GoHacking en los que participó Leonam Miiller.",
+      "intro": "Cada entrada incluye el certificado original en portugués y un enlace para verificar su autenticidad con la institución.",
+      "download": "Descargar PDF",
+      "verify": "Verificar autenticidad",
+      "course": "Curso completado",
+      "event": "Participación en evento",
+      "items": [
+        {
+          "period": "21 y 22 de diciembre de 2026",
+          "description": "Comparé métodos de autenticación multifactor mediante SMS, aplicaciones y dispositivos físicos. Estudié opciones resistentes al phishing como FIDO, passkeys y llaves YubiKey.",
+          "topic": ""
+        },
+        {
+          "period": "20 de diciembre de 2026",
+          "description": "Estudié los fundamentos de la seguridad de la información, la gestión de riesgos y la privacidad. El curso abarcó la seguridad de redes y sistemas operativos, la respuesta a incidentes y el análisis forense digital.",
+          "topic": ""
+        },
+        {
+          "period": "Del 6 de marzo al 20 de diciembre de 2026",
+          "description": "Estudié la gestión de memoria, el lenguaje ensamblador x86 y la estructura de binarios en Linux y Windows. Los laboratorios abarcaron la depuración, los desbordamientos de búfer y las protecciones de memoria.",
+          "topic": ""
+        },
+        {
+          "period": "2, 4, 9 y 11 de marzo de 2026",
+          "description": "Estudié la seguridad de las API REST y GraphQL, las solicitudes HTTP, la autenticación con JWT y los riesgos del OWASP API Security Top 10. Utilicé Postman y Burp Suite en las prácticas.",
+          "topic": ""
+        },
+        {
+          "period": "26 de febrero de 2026",
+          "description": "Participé en una sesión en directo sobre análisis forense digital en Linux, centrada en la adquisición de evidencias y la preservación de la cadena de custodia.",
+          "topic": "Análisis forense en Linux: adquisición y cadena de custodia",
+          "shortName": "Análisis forense en Linux"
+        }
+      ]
+    },
     "experience": {
       "title": "Experiencia profesional en detalle",
       "description": "Proyectos, responsabilidades y resultados a lo largo de mi trayectoria profesional.",
